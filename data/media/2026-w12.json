@@ -1,0 +1,256 @@
+{
+ "opponent": "vs NO",
+ "week": 12,
+ "sources": [
+  {
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "type": "podcast",
+   "name": "Locked On Bengals",
+   "id": "locked-on"
+  },
+  {
+   "url": "https://www.bengals.com/news/",
+   "type": "beat",
+   "name": "Bengals.com",
+   "id": "bengals-com"
+  },
+  {
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "type": "beat",
+   "name": "WCPO",
+   "id": "wcpo"
+  },
+  {
+   "url": "https://local12.com/sports/bengals",
+   "type": "beat",
+   "name": "Local 12",
+   "id": "local12"
+  },
+  {
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "type": "national",
+   "name": "ESPN",
+   "id": "espn"
+  },
+  {
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "type": "national",
+   "name": "NFL.com",
+   "id": "nfl-com"
+  },
+  {
+   "url": "https://www.theringer.com/nfl",
+   "type": "national",
+   "name": "The Ringer",
+   "id": "ringer"
+  },
+  {
+   "url": "https://www.pff.com/nfl",
+   "type": "national",
+   "name": "PFF",
+   "id": "pff"
+  }
+ ],
+ "written": "2026-11-28",
+ "season": 2026,
+ "topics": [
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Washington loss"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "pff"
+   ],
+   "topic": "Chase and Higgins doubled"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "stat_verdict": "contradicts",
+   "topic": "Blitzing Burrow"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "stat_verdict": "supports",
+   "topic": "The last third down"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Run game collapse"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "pff"
+   ],
+   "topic": "The final drive and the secondary"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "topic": "AFC North race"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Saints preview"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Mafe and the pass rush"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "pff"
+   ],
+   "topic": "Edge snap load and Stewart"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "stat_verdict": "needs a new metric",
+   "topic": "Defence vs the running quarterback"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "pff"
+   ],
+   "stat_verdict": "not testable yet",
+   "topic": "Risner out, Rivers at guard"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "topic": "Rain"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "pff"
+   ],
+   "topic": "Shough and the Saints' line"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ],
+   "topic": "Saints blitz and edge rushers"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ],
+   "stat_verdict": "contradicts",
+   "topic": "Saints run defence"
+  },
+  {
+   "sources": [
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ],
+   "topic": "Higgins' hamstring"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com"
+   ],
+   "topic": "Takeaway drought"
+  },
+  {
+   "sources": [
+    "bengals-com"
+   ],
+   "topic": "Burrow and the Brees record"
+  }
+ ]
+}
