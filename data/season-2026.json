@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "record": "7–3",
+  "record": "8–3",
   "games": [
     {
       "week": 1,
@@ -98,7 +98,9 @@
       "date": "Nov 29",
       "opp": "NO",
       "home": true,
-      "time": "1:00 pm"
+      "time": "1:00 pm",
+      "result": "W",
+      "score": "19–9"
     },
     {
       "week": 13,
