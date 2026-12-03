@@ -1,4 +1,5 @@
 {
+ "week": 12,
  "topics": [
   {
    "topic": "Washington loss",
@@ -26,7 +27,6 @@
    ]
   },
   {
-   "stat_verdict": "contradicts",
    "topic": "Blitzing Burrow",
    "sources": [
     "locked-on",
@@ -35,10 +35,10 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "contradicts"
   },
   {
-   "stat_verdict": "supports",
    "topic": "The last third down",
    "sources": [
     "locked-on",
@@ -47,10 +47,10 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
-   "stat_verdict": "supports",
    "topic": "Run game collapse",
    "sources": [
     "locked-on",
@@ -59,7 +59,8 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "The final drive and the secondary",
@@ -97,7 +98,6 @@
    ]
   },
   {
-   "stat_verdict": "supports",
    "topic": "Mafe and the pass rush",
    "sources": [
     "locked-on",
@@ -105,7 +105,8 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Edge snap load and Stewart",
@@ -118,7 +119,6 @@
    ]
   },
   {
-   "stat_verdict": "needs a new metric",
    "topic": "Defence vs the running quarterback",
    "sources": [
     "locked-on",
@@ -126,10 +126,10 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "needs a new metric"
   },
   {
-   "stat_verdict": "not testable yet",
    "topic": "Risner out, Rivers at guard",
    "sources": [
     "locked-on",
@@ -137,7 +137,8 @@
     "local12",
     "espn",
     "pff"
-   ]
+   ],
+   "stat_verdict": "not testable yet"
   },
   {
    "topic": "Rain",
@@ -169,13 +170,13 @@
    ]
   },
   {
-   "stat_verdict": "contradicts",
    "topic": "Saints run defence",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn"
-   ]
+   ],
+   "stat_verdict": "contradicts"
   },
   {
    "topic": "Higgins' hamstring",
@@ -203,54 +204,53 @@
  "opponent": "vs NO",
  "sources": [
   {
-   "type": "podcast",
    "id": "locked-on",
-   "name": "Locked On Bengals",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "name": "Locked On Bengals"
   },
   {
-   "type": "beat",
    "id": "bengals-com",
-   "name": "Bengals.com",
-   "url": "https://www.bengals.com/news/"
+   "type": "beat",
+   "url": "https://www.bengals.com/news/",
+   "name": "Bengals.com"
   },
   {
-   "type": "beat",
    "id": "wcpo",
-   "name": "WCPO",
-   "url": "https://www.wcpo.com/sports/football/bengals"
-  },
-  {
    "type": "beat",
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "name": "WCPO"
+  },
+  {
    "id": "local12",
-   "name": "Local 12",
-   "url": "https://local12.com/sports/bengals"
+   "type": "beat",
+   "url": "https://local12.com/sports/bengals",
+   "name": "Local 12"
   },
   {
-   "type": "national",
    "id": "espn",
-   "name": "ESPN",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+   "type": "national",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "name": "ESPN"
   },
   {
-   "type": "national",
    "id": "nfl-com",
-   "name": "NFL.com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+   "type": "national",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "name": "NFL.com"
   },
   {
-   "type": "national",
    "id": "ringer",
-   "name": "The Ringer",
-   "url": "https://www.theringer.com/nfl"
+   "type": "national",
+   "url": "https://www.theringer.com/nfl",
+   "name": "The Ringer"
   },
   {
-   "type": "national",
    "id": "pff",
-   "name": "PFF",
-   "url": "https://www.pff.com/nfl"
+   "type": "national",
+   "url": "https://www.pff.com/nfl",
+   "name": "PFF"
   }
  ],
- "week": 12,
  "written": "2026-11-28"
 }
