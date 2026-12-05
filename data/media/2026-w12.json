@@ -1,8 +1,6 @@
 {
- "week": 12,
  "topics": [
   {
-   "topic": "Washington loss",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -12,10 +10,10 @@
     "nfl-com",
     "ringer",
     "pff"
-   ]
+   ],
+   "topic": "Washington loss"
   },
   {
-   "topic": "Chase and Higgins doubled",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -24,10 +22,10 @@
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "Chase and Higgins doubled"
   },
   {
-   "topic": "Blitzing Burrow",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -36,10 +34,10 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "contradicts"
+   "stat_verdict": "contradicts",
+   "topic": "Blitzing Burrow"
   },
   {
-   "topic": "The last third down",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -48,10 +46,10 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "supports"
+   "stat_verdict": "supports",
+   "topic": "The last third down"
   },
   {
-   "topic": "Run game collapse",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -60,10 +58,10 @@
     "nfl-com",
     "ringer"
    ],
-   "stat_verdict": "supports"
+   "stat_verdict": "supports",
+   "topic": "Run game collapse"
   },
   {
-   "topic": "The final drive and the secondary",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -72,10 +70,10 @@
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "The final drive and the secondary"
   },
   {
-   "topic": "AFC North race",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -84,10 +82,10 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "topic": "AFC North race"
   },
   {
-   "topic": "Saints preview",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -95,10 +93,10 @@
     "nfl-com",
     "ringer",
     "pff"
-   ]
+   ],
+   "topic": "Saints preview"
   },
   {
-   "topic": "Mafe and the pass rush",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -106,20 +104,20 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "supports"
+   "stat_verdict": "supports",
+   "topic": "Mafe and the pass rush"
   },
   {
-   "topic": "Edge snap load and Stewart",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "Edge snap load and Stewart"
   },
   {
-   "topic": "Defence vs the running quarterback",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -127,10 +125,10 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "needs a new metric"
+   "stat_verdict": "needs a new metric",
+   "topic": "Defence vs the running quarterback"
   },
   {
-   "topic": "Risner out, Rivers at guard",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -138,10 +136,10 @@
     "espn",
     "pff"
    ],
-   "stat_verdict": "not testable yet"
+   "stat_verdict": "not testable yet",
+   "topic": "Risner out, Rivers at guard"
   },
   {
-   "topic": "Rain",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -149,108 +147,110 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "topic": "Rain"
   },
   {
-   "topic": "Shough and the Saints' line",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "Shough and the Saints' line"
   },
   {
-   "topic": "Saints blitz and edge rushers",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ]
-  },
-  {
-   "topic": "Saints run defence",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn"
    ],
-   "stat_verdict": "contradicts"
+   "topic": "Saints blitz and edge rushers"
   },
   {
-   "topic": "Higgins' hamstring",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ],
+   "stat_verdict": "contradicts",
+   "topic": "Saints run defence"
+  },
+  {
    "sources": [
     "bengals-com",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "topic": "Higgins' hamstring"
   },
   {
-   "topic": "Takeaway drought",
    "sources": [
     "locked-on",
     "bengals-com"
-   ]
+   ],
+   "topic": "Takeaway drought"
   },
   {
-   "topic": "Burrow and the Brees record",
    "sources": [
     "bengals-com"
-   ]
+   ],
+   "topic": "Burrow and the Brees record"
   }
  ],
- "season": 2026,
- "opponent": "vs NO",
+ "written": "2026-11-28",
+ "week": 12,
  "sources": [
   {
-   "id": "locked-on",
-   "type": "podcast",
+   "name": "Locked On Bengals",
    "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "name": "Locked On Bengals"
+   "id": "locked-on",
+   "type": "podcast"
   },
   {
-   "id": "bengals-com",
-   "type": "beat",
+   "name": "Bengals.com",
    "url": "https://www.bengals.com/news/",
-   "name": "Bengals.com"
+   "id": "bengals-com",
+   "type": "beat"
   },
   {
-   "id": "wcpo",
-   "type": "beat",
+   "name": "WCPO",
    "url": "https://www.wcpo.com/sports/football/bengals",
-   "name": "WCPO"
+   "id": "wcpo",
+   "type": "beat"
   },
   {
-   "id": "local12",
-   "type": "beat",
+   "name": "Local 12",
    "url": "https://local12.com/sports/bengals",
-   "name": "Local 12"
+   "id": "local12",
+   "type": "beat"
   },
   {
-   "id": "espn",
-   "type": "national",
+   "name": "ESPN",
    "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "name": "ESPN"
+   "id": "espn",
+   "type": "national"
   },
   {
-   "id": "nfl-com",
-   "type": "national",
+   "name": "NFL.com",
    "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "name": "NFL.com"
+   "id": "nfl-com",
+   "type": "national"
   },
   {
-   "id": "ringer",
-   "type": "national",
+   "name": "The Ringer",
    "url": "https://www.theringer.com/nfl",
-   "name": "The Ringer"
+   "id": "ringer",
+   "type": "national"
   },
   {
-   "id": "pff",
-   "type": "national",
+   "name": "PFF",
    "url": "https://www.pff.com/nfl",
-   "name": "PFF"
+   "id": "pff",
+   "type": "national"
   }
  ],
- "written": "2026-11-28"
+ "opponent": "vs NO",
+ "season": 2026
 }

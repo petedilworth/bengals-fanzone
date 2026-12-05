@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:34:45+00:00",
+ "generated": "2026-12-05T19:23:35+00:00",
  "season": 2026,
  "team": "CIN",
  "opponent": "CLE",
@@ -8,13 +8,13 @@
    "label": "1st-and-10 at your own 25",
    "why": "Where most drives start after a touchback.",
    "ep": 1.0,
-   "n": 1806
+   "n": 1808
   },
   {
    "label": "3rd-and-8 at your own 30",
    "why": "The passing down a pass rush wants to force.",
    "ep": 0.2,
-   "n": 222
+   "n": 223
   },
   {
    "label": "3rd-and-2 near midfield",
@@ -26,7 +26,7 @@
    "label": "1st-and-10 at the opponent's 25",
    "why": "The edge of field-goal range.",
    "ep": 4.0,
-   "n": 1055
+   "n": 1058
   },
   {
    "label": "1st-and-goal at the 5",

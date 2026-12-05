@@ -1,0 +1,248 @@
+{
+ "topics": [
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Saints win"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "topic": "Rain and wind"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Chase's quiet day and Ward"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Sanders for Watson"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "topic": "Fourth-down and goal-line stops"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Mafe"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "ringer"
+   ],
+   "topic": "Higgins' hamstring"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Run game"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "ringer"
+   ],
+   "topic": "Burrow's ankle"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "topic": "AFC North race and seeding"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "espn",
+    "nfl-com"
+   ],
+   "stat_verdict": "needs a new metric",
+   "topic": "Dax Hill and the secondary"
+  },
+  {
+   "sources": [
+    "wcpo",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "MVP race"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ],
+   "topic": "Browns defence without Garrett"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Risner's return and the line"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ],
+   "topic": "Fannin and the tight ends"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "espn"
+   ],
+   "topic": "Edge rotation and Stewart"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "wcpo"
+   ],
+   "topic": "Chiefs game moved"
+  },
+  {
+   "sources": [
+    "locked-on"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Browns run defence"
+  },
+  {
+   "sources": [
+    "locked-on"
+   ],
+   "stat_verdict": "needs a new metric",
+   "topic": "Perine and Brown"
+  }
+ ],
+ "written": "2026-12-05",
+ "week": 13,
+ "sources": [
+  {
+   "name": "Locked On Bengals",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "id": "locked-on",
+   "type": "podcast"
+  },
+  {
+   "name": "Bengals.com",
+   "url": "https://www.bengals.com/news/",
+   "id": "bengals-com",
+   "type": "beat"
+  },
+  {
+   "name": "WCPO",
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "id": "wcpo",
+   "type": "beat"
+  },
+  {
+   "name": "Local 12",
+   "url": "https://local12.com/sports/bengals",
+   "id": "local12",
+   "type": "beat"
+  },
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "id": "espn",
+   "type": "national"
+  },
+  {
+   "name": "NFL.com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "id": "nfl-com",
+   "type": "national"
+  },
+  {
+   "name": "The Ringer",
+   "url": "https://www.theringer.com/nfl",
+   "id": "ringer",
+   "type": "national"
+  },
+  {
+   "name": "PFF",
+   "url": "https://www.pff.com/nfl",
+   "id": "pff",
+   "type": "national"
+  }
+ ],
+ "opponent": "at CLE",
+ "season": 2026
+}
