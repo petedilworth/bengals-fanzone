@@ -1,248 +1,248 @@
 {
- "topics": [
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Saints win"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Rain and wind"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Chase's quiet day and Ward"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Sanders for Watson"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Fourth-down and goal-line stops"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "stat_verdict": "supports",
-   "topic": "Mafe"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "ringer"
-   ],
-   "topic": "Higgins' hamstring"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "stat_verdict": "supports",
-   "topic": "Run game"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "ringer"
-   ],
-   "topic": "Burrow's ankle"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "AFC North race and seeding"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "espn",
-    "nfl-com"
-   ],
-   "stat_verdict": "needs a new metric",
-   "topic": "Dax Hill and the secondary"
-  },
-  {
-   "sources": [
-    "wcpo",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "MVP race"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Browns defence without Garrett"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ],
-   "stat_verdict": "supports",
-   "topic": "Risner's return and the line"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ],
-   "topic": "Fannin and the tight ends"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn"
-   ],
-   "topic": "Edge rotation and Stewart"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "wcpo"
-   ],
-   "topic": "Chiefs game moved"
-  },
-  {
-   "sources": [
-    "locked-on"
-   ],
-   "stat_verdict": "supports",
-   "topic": "Browns run defence"
-  },
-  {
-   "sources": [
-    "locked-on"
-   ],
-   "stat_verdict": "needs a new metric",
-   "topic": "Perine and Brown"
-  }
- ],
- "written": "2026-12-05",
  "week": 13,
  "sources": [
   {
    "name": "Locked On Bengals",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "type": "podcast",
    "id": "locked-on",
-   "type": "podcast"
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
   },
   {
    "name": "Bengals.com",
-   "url": "https://www.bengals.com/news/",
+   "type": "beat",
    "id": "bengals-com",
-   "type": "beat"
+   "url": "https://www.bengals.com/news/"
   },
   {
    "name": "WCPO",
-   "url": "https://www.wcpo.com/sports/football/bengals",
+   "type": "beat",
    "id": "wcpo",
-   "type": "beat"
+   "url": "https://www.wcpo.com/sports/football/bengals"
   },
   {
    "name": "Local 12",
-   "url": "https://local12.com/sports/bengals",
+   "type": "beat",
    "id": "local12",
-   "type": "beat"
+   "url": "https://local12.com/sports/bengals"
   },
   {
    "name": "ESPN",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "type": "national",
    "id": "espn",
-   "type": "national"
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
   },
   {
    "name": "NFL.com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "type": "national",
    "id": "nfl-com",
-   "type": "national"
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
   },
   {
    "name": "The Ringer",
-   "url": "https://www.theringer.com/nfl",
+   "type": "national",
    "id": "ringer",
-   "type": "national"
+   "url": "https://www.theringer.com/nfl"
   },
   {
    "name": "PFF",
-   "url": "https://www.pff.com/nfl",
+   "type": "national",
    "id": "pff",
-   "type": "national"
+   "url": "https://www.pff.com/nfl"
   }
  ],
+ "topics": [
+  {
+   "topic": "Saints win",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Rain and wind",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Chase's quiet day and Ward",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Sanders for Watson",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Fourth-down and goal-line stops",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Mafe",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Higgins' hamstring",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Run game",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Burrow's ankle",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "AFC North race and seeding",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Dax Hill and the secondary",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "MVP race",
+   "sources": [
+    "wcpo",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Browns defence without Garrett",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Risner's return and the line",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Fannin and the tight ends",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Edge rotation and Stewart",
+   "sources": [
+    "locked-on",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Chiefs game moved",
+   "sources": [
+    "locked-on",
+    "wcpo"
+   ]
+  },
+  {
+   "topic": "Browns run defence",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on"
+   ]
+  },
+  {
+   "topic": "Perine and Brown",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on"
+   ]
+  }
+ ],
+ "written": "2026-12-05",
  "opponent": "at CLE",
  "season": 2026
 }

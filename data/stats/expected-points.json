@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-05T19:23:35+00:00",
+ "generated": "2026-12-08T00:35:51+00:00",
  "season": 2026,
  "team": "CIN",
- "opponent": "CLE",
+ "opponent": "KC",
  "situations": [
   {
    "label": "1st-and-10 at your own 25",
    "why": "Where most drives start after a touchback.",
    "ep": 1.0,
-   "n": 1808
+   "n": 1849
   },
   {
    "label": "3rd-and-8 at your own 30",
    "why": "The passing down a pass rush wants to force.",
    "ep": 0.2,
-   "n": 223
+   "n": 227
   },
   {
    "label": "3rd-and-2 near midfield",
    "why": "Short yardage: run it or throw it quick.",
    "ep": 1.9,
-   "n": 272
+   "n": 279
   },
   {
    "label": "1st-and-10 at the opponent's 25",
    "why": "The edge of field-goal range.",
-   "ep": 4.0,
-   "n": 1058
+   "ep": 3.9,
+   "n": 1087
   },
   {
    "label": "1st-and-goal at the 5",
    "why": "Touchdown or settle for three.",
    "ep": 5.4,
-   "n": 355
+   "n": 364
   }
  ],
  "situations_seasons": "2025–26",
@@ -41,76 +41,76 @@
    "team": "CIN",
    "side": "offence",
    "note": "Best offensive play",
-   "week": 12,
+   "week": 13,
    "offence": "CIN",
-   "defence": "NO",
+   "defence": "CLE",
    "quarter": 1,
-   "clock": "13:40",
-   "situation": "3rd-and-13 at CIN 25",
-   "text": "J.Burrow pass deep left to A.Iosivas to NO 32 for 43 yards",
-   "ep_before": 0.0,
-   "epa": 3.1,
-   "for_team": 3.1
+   "clock": "02:03",
+   "situation": "2nd-and-11 at CIN 10",
+   "text": "J.Burrow pass short middle to J.Chase ran ob at CIN 48 for 38 yards",
+   "ep_before": -0.7,
+   "epa": 2.5,
+   "for_team": 2.5
   },
   {
    "team": "CIN",
    "side": "offence",
    "note": "Costliest offensive play",
-   "week": 12,
+   "week": 13,
    "offence": "CIN",
-   "defence": "NO",
-   "quarter": 2,
-   "clock": "06:21",
-   "situation": "4th-and-3 at NO 7",
-   "text": "J.Burrow pass incomplete short left to M.Gesicki",
-   "ep_before": 2.1,
-   "epa": -2.1,
-   "for_team": -2.1
+   "defence": "CLE",
+   "quarter": 4,
+   "clock": "05:59",
+   "situation": "2nd-and-3 at CLE 45",
+   "text": "J.Burrow pass deep right intended for J.Chase INTERCEPTED by D.Ward at CLE 26. D.Ward ran ob at CIN 40 for 34 yards. CLE-D.Ward was injured during the play",
+   "ep_before": 2.2,
+   "epa": -5.5,
+   "for_team": -5.5
   },
   {
    "team": "CIN",
    "side": "defence",
    "note": "Best defensive play",
-   "week": 12,
-   "offence": "NO",
+   "week": 13,
+   "offence": "CLE",
    "defence": "CIN",
-   "quarter": 1,
-   "clock": "02:26",
-   "situation": "4th-and-1 at CIN 1",
-   "text": "T.Shough pass incomplete short right to O.Delp",
-   "ep_before": 3.8,
-   "epa": -3.7,
-   "for_team": 3.7
+   "quarter": 2,
+   "clock": "05:29",
+   "situation": "1st-and-10 at CIN 10",
+   "text": "S.Sanders FUMBLES at CIN 15, touched at CIN 17, RECOVERED by CIN-M.Murphy at CIN 19",
+   "ep_before": 4.0,
+   "epa": -4.5,
+   "for_team": 4.5
   },
   {
-   "team": "CLE",
+   "team": "KC",
    "side": "offence",
    "note": "Best offensive play",
-   "week": 12,
-   "offence": "CLE",
-   "defence": "LV",
-   "quarter": 2,
-   "clock": "00:09",
-   "situation": "2nd-and-4 at LV 4",
-   "text": "D.Watson pass short right to J.Jeudy for 4 yards, TOUCHDOWN",
-   "ep_before": 3.8,
-   "epa": 3.1,
-   "for_team": 3.1
+   "week": 13,
+   "offence": "KC",
+   "defence": "LA",
+   "quarter": 3,
+   "clock": "00:19",
+   "situation": "1st-and-10 at KC 20",
+   "text": "P.Mahomes pass deep right to X.Worthy pushed ob at LA 42 for 38 yards",
+   "ep_before": 0.5,
+   "epa": 1.9,
+   "for_team": 1.9
   },
   {
-   "team": "CLE",
+   "team": "KC",
    "side": "offence",
    "note": "Costliest offensive play",
-   "week": 12,
-   "offence": "CLE",
-   "defence": "LV",
-   "quarter": 4,
-   "clock": "05:41",
-   "situation": "3rd-and-4 at CLE 30",
-   "text": "D.Watson sacked at CLE 21 for -9 yards",
-   "ep_before": 0.4,
-   "epa": -1.7,
-   "for_team": -1.7
+   "week": 13,
+   "offence": "KC",
+   "defence": "LA",
+   "quarter": 3,
+   "clock": "06:25",
+   "situation": "1st-and-10 at LA 38",
+   "text": "P.Mahomes pass deep right intended for R.Rice INTERCEPTED by Q.Lake at LA 22. Q.Lake to LA 22 for no gain",
+   "ep_before": 2.5,
+   "epa": -3.6,
+   "for_team": -3.6
   }
  ],
  "source": "nflverse play-by-play (nflfastR expected points model)",
