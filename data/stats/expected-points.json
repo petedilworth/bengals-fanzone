@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:35:51+00:00",
+ "generated": "2026-12-10T01:34:31+00:00",
  "season": 2026,
  "team": "CIN",
  "opponent": "KC",
@@ -8,7 +8,7 @@
    "label": "1st-and-10 at your own 25",
    "why": "Where most drives start after a touchback.",
    "ep": 1.0,
-   "n": 1849
+   "n": 1852
   },
   {
    "label": "3rd-and-8 at your own 30",
@@ -20,19 +20,19 @@
    "label": "3rd-and-2 near midfield",
    "why": "Short yardage: run it or throw it quick.",
    "ep": 1.9,
-   "n": 279
+   "n": 280
   },
   {
    "label": "1st-and-10 at the opponent's 25",
    "why": "The edge of field-goal range.",
    "ep": 3.9,
-   "n": 1087
+   "n": 1088
   },
   {
    "label": "1st-and-goal at the 5",
    "why": "Touchdown or settle for three.",
    "ep": 5.4,
-   "n": 364
+   "n": 366
   }
  ],
  "situations_seasons": "2025–26",

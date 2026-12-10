@@ -1,58 +1,59 @@
 {
  "week": 12,
+ "opponent": "vs NO",
+ "season": 2026,
  "sources": [
   {
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
    "name": "Locked On Bengals",
-   "type": "podcast",
    "id": "locked-on",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+   "type": "podcast"
   },
   {
+   "url": "https://www.bengals.com/news/",
    "name": "Bengals.com",
-   "type": "beat",
    "id": "bengals-com",
-   "url": "https://www.bengals.com/news/"
+   "type": "beat"
   },
   {
+   "url": "https://www.wcpo.com/sports/football/bengals",
    "name": "WCPO",
-   "type": "beat",
    "id": "wcpo",
-   "url": "https://www.wcpo.com/sports/football/bengals"
+   "type": "beat"
   },
   {
+   "url": "https://local12.com/sports/bengals",
    "name": "Local 12",
-   "type": "beat",
    "id": "local12",
-   "url": "https://local12.com/sports/bengals"
+   "type": "beat"
   },
   {
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
    "name": "ESPN",
-   "type": "national",
    "id": "espn",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+   "type": "national"
   },
   {
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
    "name": "NFL.com",
-   "type": "national",
    "id": "nfl-com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+   "type": "national"
   },
   {
+   "url": "https://www.theringer.com/nfl",
    "name": "The Ringer",
-   "type": "national",
    "id": "ringer",
-   "url": "https://www.theringer.com/nfl"
+   "type": "national"
   },
   {
+   "url": "https://www.pff.com/nfl",
    "name": "PFF",
-   "type": "national",
    "id": "pff",
-   "url": "https://www.pff.com/nfl"
+   "type": "national"
   }
  ],
  "topics": [
   {
-   "topic": "Washington loss",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -62,10 +63,10 @@
     "nfl-com",
     "ringer",
     "pff"
-   ]
+   ],
+   "topic": "Washington loss"
   },
   {
-   "topic": "Chase and Higgins doubled",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -74,11 +75,22 @@
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "Chase and Higgins doubled"
   },
   {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
    "topic": "Blitzing Burrow",
-   "stat_verdict": "contradicts",
+   "stat_verdict": "contradicts"
+  },
+  {
    "sources": [
     "locked-on",
     "bengals-com",
@@ -86,23 +98,11 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
-  },
-  {
+   ],
    "topic": "The last third down",
-   "stat_verdict": "supports",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ]
+   "stat_verdict": "supports"
   },
   {
-   "topic": "Run game collapse",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -110,10 +110,11 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "topic": "Run game collapse",
+   "stat_verdict": "supports"
   },
   {
-   "topic": "The final drive and the secondary",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -122,10 +123,10 @@
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "The final drive and the secondary"
   },
   {
-   "topic": "AFC North race",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -134,10 +135,10 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "topic": "AFC North race"
   },
   {
-   "topic": "Saints preview",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -145,53 +146,53 @@
     "nfl-com",
     "ringer",
     "pff"
-   ]
+   ],
+   "topic": "Saints preview"
   },
   {
-   "topic": "Mafe and the pass rush",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "topic": "Mafe and the pass rush",
+   "stat_verdict": "supports"
   },
   {
-   "topic": "Edge snap load and Stewart",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "Edge snap load and Stewart"
   },
   {
-   "topic": "Defence vs the running quarterback",
-   "stat_verdict": "needs a new metric",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "topic": "Defence vs the running quarterback",
+   "stat_verdict": "needs a new metric"
   },
   {
-   "topic": "Risner out, Rivers at guard",
-   "stat_verdict": "not testable yet",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn",
     "pff"
-   ]
+   ],
+   "topic": "Risner out, Rivers at guard",
+   "stat_verdict": "not testable yet"
   },
   {
-   "topic": "Rain",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -199,58 +200,57 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "topic": "Rain"
   },
   {
-   "topic": "Shough and the Saints' line",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "topic": "Shough and the Saints' line"
   },
   {
-   "topic": "Saints blitz and edge rushers",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn"
-   ]
+   ],
+   "topic": "Saints blitz and edge rushers"
   },
   {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ],
    "topic": "Saints run defence",
-   "stat_verdict": "contradicts",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ]
+   "stat_verdict": "contradicts"
   },
   {
-   "topic": "Higgins' hamstring",
    "sources": [
     "bengals-com",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "topic": "Higgins' hamstring"
   },
   {
-   "topic": "Takeaway drought",
    "sources": [
     "locked-on",
     "bengals-com"
-   ]
+   ],
+   "topic": "Takeaway drought"
   },
   {
-   "topic": "Burrow and the Brees record",
    "sources": [
     "bengals-com"
-   ]
+   ],
+   "topic": "Burrow and the Brees record"
   }
  ],
- "written": "2026-11-28",
- "opponent": "vs NO",
- "season": 2026
+ "written": "2026-11-28"
 }
