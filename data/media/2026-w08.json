@@ -1,7 +1,56 @@
 {
+ "week": 8,
+ "sources": [
+  {
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "id": "locked-on",
+   "name": "Locked On Bengals"
+  },
+  {
+   "type": "beat",
+   "url": "https://www.bengals.com/news/",
+   "id": "bengals-com",
+   "name": "Bengals.com"
+  },
+  {
+   "type": "beat",
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "id": "wcpo",
+   "name": "WCPO"
+  },
+  {
+   "type": "beat",
+   "url": "https://local12.com/sports/bengals",
+   "id": "local12",
+   "name": "Local 12"
+  },
+  {
+   "type": "national",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "id": "espn",
+   "name": "ESPN"
+  },
+  {
+   "type": "national",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "id": "nfl-com",
+   "name": "NFL.com"
+  },
+  {
+   "type": "national",
+   "url": "https://www.theringer.com/nfl",
+   "id": "ringer",
+   "name": "The Ringer"
+  },
+  {
+   "type": "national",
+   "url": "https://www.pff.com/nfl",
+   "id": "pff",
+   "name": "PFF"
+  }
+ ],
  "season": 2026,
- "opponent": "vs TEN",
- "written": "2026-10-28",
  "topics": [
   {
    "topic": "Halftime adjustments",
@@ -29,7 +78,6 @@
   },
   {
    "topic": "Burrow efficiency",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -37,7 +85,8 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Chase gravity and Higgins one-on-ones",
@@ -63,7 +112,6 @@
   },
   {
    "topic": "Hendrickson vs Orlando Brown",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -71,28 +119,29 @@
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Lawrence and Mafe",
-   "stat_verdict": "contradicts",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "stat_verdict": "contradicts"
   },
   {
    "topic": "Titans preview and Pollard",
-   "stat_verdict": "supports",
    "sources": [
     "bengals-com",
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Tight end room after All",
@@ -105,22 +154,22 @@
   },
   {
    "topic": "Run defence explosives and tackling",
-   "stat_verdict": "not testable yet",
    "sources": [
     "locked-on",
     "bengals-com",
     "nfl-com",
     "pff"
-   ]
+   ],
+   "stat_verdict": "not testable yet"
   },
   {
    "topic": "Shotgun vs under centre",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Third-down defence",
@@ -132,11 +181,11 @@
   },
   {
    "topic": "Run game efficiency",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "espn"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Trade deadline targets",
@@ -147,61 +196,12 @@
   },
   {
    "topic": "Chase slot alignment",
-   "stat_verdict": "needs a new metric",
    "sources": [
     "locked-on"
-   ]
+   ],
+   "stat_verdict": "needs a new metric"
   }
  ],
- "sources": [
-  {
-   "id": "locked-on",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "name": "Locked On Bengals",
-   "type": "podcast"
-  },
-  {
-   "id": "bengals-com",
-   "url": "https://www.bengals.com/news/",
-   "name": "Bengals.com",
-   "type": "beat"
-  },
-  {
-   "id": "wcpo",
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "name": "WCPO",
-   "type": "beat"
-  },
-  {
-   "id": "local12",
-   "url": "https://local12.com/sports/bengals",
-   "name": "Local 12",
-   "type": "beat"
-  },
-  {
-   "id": "espn",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "name": "ESPN",
-   "type": "national"
-  },
-  {
-   "id": "nfl-com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "name": "NFL.com",
-   "type": "national"
-  },
-  {
-   "id": "ringer",
-   "url": "https://www.theringer.com/nfl",
-   "name": "The Ringer",
-   "type": "national"
-  },
-  {
-   "id": "pff",
-   "url": "https://www.pff.com/nfl",
-   "name": "PFF",
-   "type": "national"
-  }
- ],
- "week": 8
+ "opponent": "vs TEN",
+ "written": "2026-10-28"
 }

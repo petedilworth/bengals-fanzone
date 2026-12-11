@@ -1,7 +1,56 @@
 {
+ "week": 12,
+ "sources": [
+  {
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "id": "locked-on",
+   "name": "Locked On Bengals"
+  },
+  {
+   "type": "beat",
+   "url": "https://www.bengals.com/news/",
+   "id": "bengals-com",
+   "name": "Bengals.com"
+  },
+  {
+   "type": "beat",
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "id": "wcpo",
+   "name": "WCPO"
+  },
+  {
+   "type": "beat",
+   "url": "https://local12.com/sports/bengals",
+   "id": "local12",
+   "name": "Local 12"
+  },
+  {
+   "type": "national",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "id": "espn",
+   "name": "ESPN"
+  },
+  {
+   "type": "national",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "id": "nfl-com",
+   "name": "NFL.com"
+  },
+  {
+   "type": "national",
+   "url": "https://www.theringer.com/nfl",
+   "id": "ringer",
+   "name": "The Ringer"
+  },
+  {
+   "type": "national",
+   "url": "https://www.pff.com/nfl",
+   "id": "pff",
+   "name": "PFF"
+  }
+ ],
  "season": 2026,
- "opponent": "vs NO",
- "written": "2026-11-28",
  "topics": [
   {
    "topic": "Washington loss",
@@ -30,7 +79,6 @@
   },
   {
    "topic": "Blitzing Burrow",
-   "stat_verdict": "contradicts",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -38,11 +86,11 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "contradicts"
   },
   {
    "topic": "The last third down",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -50,11 +98,11 @@
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Run game collapse",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -62,7 +110,8 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "The final drive and the secondary",
@@ -101,14 +150,14 @@
   },
   {
    "topic": "Mafe and the pass rush",
-   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "supports"
   },
   {
    "topic": "Edge snap load and Stewart",
@@ -122,25 +171,25 @@
   },
   {
    "topic": "Defence vs the running quarterback",
-   "stat_verdict": "needs a new metric",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn",
     "nfl-com"
-   ]
+   ],
+   "stat_verdict": "needs a new metric"
   },
   {
    "topic": "Risner out, Rivers at guard",
-   "stat_verdict": "not testable yet",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn",
     "pff"
-   ]
+   ],
+   "stat_verdict": "not testable yet"
   },
   {
    "topic": "Rain",
@@ -173,12 +222,12 @@
   },
   {
    "topic": "Saints run defence",
-   "stat_verdict": "contradicts",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn"
-   ]
+   ],
+   "stat_verdict": "contradicts"
   },
   {
    "topic": "Higgins' hamstring",
@@ -202,55 +251,6 @@
    ]
   }
  ],
- "sources": [
-  {
-   "id": "locked-on",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "name": "Locked On Bengals",
-   "type": "podcast"
-  },
-  {
-   "id": "bengals-com",
-   "url": "https://www.bengals.com/news/",
-   "name": "Bengals.com",
-   "type": "beat"
-  },
-  {
-   "id": "wcpo",
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "name": "WCPO",
-   "type": "beat"
-  },
-  {
-   "id": "local12",
-   "url": "https://local12.com/sports/bengals",
-   "name": "Local 12",
-   "type": "beat"
-  },
-  {
-   "id": "espn",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "name": "ESPN",
-   "type": "national"
-  },
-  {
-   "id": "nfl-com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "name": "NFL.com",
-   "type": "national"
-  },
-  {
-   "id": "ringer",
-   "url": "https://www.theringer.com/nfl",
-   "name": "The Ringer",
-   "type": "national"
-  },
-  {
-   "id": "pff",
-   "url": "https://www.pff.com/nfl",
-   "name": "PFF",
-   "type": "national"
-  }
- ],
- "week": 12
+ "opponent": "vs NO",
+ "written": "2026-11-28"
 }
