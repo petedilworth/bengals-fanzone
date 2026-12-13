@@ -1,5 +1,5 @@
 {
-  "downloaded_bytes": 216406,
+  "downloaded_bytes": 23075752,
   "sources": [
     {
       "name": "pbp",
@@ -7,11 +7,9 @@
       "label": "nflverse play-by-play",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
       "file": "data/raw/pbp_2026.parquet",
-      "checked": "2026-12-11T04:30:16+00:00",
+      "checked": "2026-12-13T03:01:57+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 15435193
     },
     {
       "name": "pbp",
@@ -19,7 +17,7 @@
       "label": "nflverse play-by-play",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.parquet",
       "file": "data/raw/pbp_2025.parquet",
-      "checked": "2026-12-11T04:30:16+00:00",
+      "checked": "2026-12-13T03:01:57+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -31,11 +29,9 @@
       "label": "FTN charting (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2026.parquet",
       "file": "data/raw/ftn_2026.parquet",
-      "checked": "2026-12-11T04:30:16+00:00",
+      "checked": "2026-12-13T03:01:57+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 395240
     },
     {
       "name": "ftn",
@@ -43,7 +39,7 @@
       "label": "FTN charting (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2025.parquet",
       "file": "data/raw/ftn_2025.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:57+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -55,9 +51,11 @@
       "label": "Pro Football Reference weekly passing (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.parquet",
       "file": "data/raw/pfr_pass_2026.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:57+00:00",
       "ok": true,
-      "downloaded": 23906
+      "downloaded": 0,
+      "cached": true,
+      "note": "unchanged (304)"
     },
     {
       "name": "pfr_pass",
@@ -65,7 +63,7 @@
       "label": "Pro Football Reference weekly passing (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2025.parquet",
       "file": "data/raw/pfr_pass_2025.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -77,9 +75,11 @@
       "label": "Pro Football Reference weekly rushing (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.parquet",
       "file": "data/raw/pfr_rush_2026.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
-      "downloaded": 33377
+      "downloaded": 0,
+      "cached": true,
+      "note": "unchanged (304)"
     },
     {
       "name": "pfr_rush",
@@ -87,7 +87,7 @@
       "label": "Pro Football Reference weekly rushing (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2025.parquet",
       "file": "data/raw/pfr_rush_2025.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -99,9 +99,11 @@
       "label": "Pro Football Reference weekly receiving (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.parquet",
       "file": "data/raw/pfr_rec_2026.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
-      "downloaded": 40879
+      "downloaded": 0,
+      "cached": true,
+      "note": "unchanged (304)"
     },
     {
       "name": "pfr_rec",
@@ -109,7 +111,7 @@
       "label": "Pro Football Reference weekly receiving (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2025.parquet",
       "file": "data/raw/pfr_rec_2025.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -121,9 +123,11 @@
       "label": "Pro Football Reference weekly defence (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.parquet",
       "file": "data/raw/pfr_def_2026.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
-      "downloaded": 118244
+      "downloaded": 0,
+      "cached": true,
+      "note": "unchanged (304)"
     },
     {
       "name": "pfr_def",
@@ -131,7 +135,7 @@
       "label": "Pro Football Reference weekly defence (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2025.parquet",
       "file": "data/raw/pfr_def_2025.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -143,11 +147,9 @@
       "label": "Next Gen Stats passing (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.parquet",
       "file": "data/raw/ngs_passing.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:58+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 774367
     },
     {
       "name": "ngs_rushing",
@@ -155,11 +157,9 @@
       "label": "Next Gen Stats rushing (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.parquet",
       "file": "data/raw/ngs_rushing.parquet",
-      "checked": "2026-12-11T04:30:17+00:00",
+      "checked": "2026-12-13T03:01:59+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 409952
     },
     {
       "name": "ngs_receiving",
@@ -167,11 +167,9 @@
       "label": "Next Gen Stats receiving (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.parquet",
       "file": "data/raw/ngs_receiving.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:01:59+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 1190663
     },
     {
       "name": "snap_counts",
@@ -179,11 +177,9 @@
       "label": "Snap counts (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
       "file": "data/raw/snap_counts_2026.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:01:59+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 177578
     },
     {
       "name": "snap_counts",
@@ -191,7 +187,7 @@
       "label": "Snap counts (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2025.parquet",
       "file": "data/raw/snap_counts_2025.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:01:59+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -203,11 +199,9 @@
       "label": "Injury reports (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
       "file": "data/raw/injuries_2026.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:01:59+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 81357
     },
     {
       "name": "injuries",
@@ -215,7 +209,7 @@
       "label": "Injury reports (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2025.parquet",
       "file": "data/raw/injuries_2025.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:02:00+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -227,11 +221,9 @@
       "label": "Depth charts (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.parquet",
       "file": "data/raw/depth_charts_2026.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:02:00+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 3756916
     },
     {
       "name": "depth_charts",
@@ -239,7 +231,7 @@
       "label": "Depth charts (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2025.parquet",
       "file": "data/raw/depth_charts_2025.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:02:00+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
@@ -251,11 +243,9 @@
       "label": "Weekly rosters (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.parquet",
       "file": "data/raw/rosters_2026.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:02:00+00:00",
       "ok": true,
-      "downloaded": 0,
-      "cached": true,
-      "note": "unchanged (304)"
+      "downloaded": 854486
     },
     {
       "name": "rosters",
@@ -263,14 +253,14 @@
       "label": "Weekly rosters (via nflverse)",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2025.parquet",
       "file": "data/raw/rosters_2025.parquet",
-      "checked": "2026-12-11T04:30:18+00:00",
+      "checked": "2026-12-13T03:02:00+00:00",
       "ok": true,
       "downloaded": 0,
       "cached": true,
       "note": "finished season, never re-pulled"
     }
   ],
-  "generated": "2026-12-11T04:30:16+00:00",
+  "generated": "2026-12-13T03:01:57+00:00",
   "status": {
     "pbp": {
       "through_week": 13,
