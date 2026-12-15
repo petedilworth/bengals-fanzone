@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "record": "8–4",
+  "record": "9–4",
   "games": [
     {
       "week": 1,
@@ -116,7 +116,9 @@
       "date": "Dec 13",
       "opp": "KC",
       "home": true,
-      "time": "4:25 pm"
+      "time": "4:25 pm",
+      "result": "W",
+      "score": "30–20"
     },
     {
       "week": 15,

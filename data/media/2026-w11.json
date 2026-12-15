@@ -1,4 +1,167 @@
 {
+ "opponent": "at WAS",
+ "written": "2026-11-18",
+ "topics": [
+  {
+   "topic": "Steelers win",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Burrow MVP run",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Chase and Higgins production",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Pass protection and Mims",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Blitzing Burrow",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Defence vs Warren and the run",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Commanders preview",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Jayden Daniels",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "AFC top seed",
+   "sources": [
+    "locked-on",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Run game and Chase Brown",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Fairchild and Risner, line depth",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "espn",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Linebackers Knight and Carter",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12"
+   ]
+  },
+  {
+   "topic": "Special teams",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Trade deadline aftermath",
+   "sources": [
+    "locked-on",
+    "local12",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Shotgun vs under centre",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "espn",
+    "nfl-com"
+   ]
+  }
+ ],
+ "week": 11,
  "sources": [
   {
    "url": "https://podcasts.apple.com/us/podcast/id1159723162",
@@ -49,168 +212,5 @@
    "id": "pff"
   }
  ],
- "season": 2026,
- "topics": [
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Steelers win"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Burrow MVP run"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Chase and Higgins production"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "pff"
-   ],
-   "topic": "Pass protection and Mims",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Blitzing Burrow",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "pff"
-   ],
-   "topic": "Defence vs Warren and the run",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Commanders preview"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Jayden Daniels"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "AFC top seed"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Run game and Chase Brown",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "espn",
-    "pff"
-   ],
-   "topic": "Fairchild and Risner, line depth"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12"
-   ],
-   "topic": "Linebackers Knight and Carter"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "pff"
-   ],
-   "topic": "Special teams"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "local12",
-    "ringer"
-   ],
-   "topic": "Trade deadline aftermath"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Shotgun vs under centre",
-   "stat_verdict": "supports"
-  }
- ],
- "week": 11,
- "written": "2026-11-18",
- "opponent": "at WAS"
+ "season": 2026
 }

@@ -1,4 +1,158 @@
 {
+ "opponent": "vs TEN",
+ "written": "2026-10-28",
+ "topics": [
+  {
+   "topic": "Halftime adjustments",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "First-half slow start",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Burrow efficiency",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Chase gravity and Higgins one-on-ones",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "AFC North race",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Hendrickson vs Orlando Brown",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Lawrence and Mafe",
+   "stat_verdict": "contradicts",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Titans preview and Pollard",
+   "stat_verdict": "supports",
+   "sources": [
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Tight end room after All",
+   "sources": [
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Run defence explosives and tackling",
+   "stat_verdict": "not testable yet",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "nfl-com",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Shotgun vs under centre",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Third-down defence",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Run game efficiency",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Trade deadline targets",
+   "sources": [
+    "locked-on",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Chase slot alignment",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on"
+   ]
+  }
+ ],
+ "week": 8,
  "sources": [
   {
    "url": "https://podcasts.apple.com/us/podcast/id1159723162",
@@ -49,159 +203,5 @@
    "id": "pff"
   }
  ],
- "season": 2026,
- "topics": [
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Halftime adjustments"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "First-half slow start"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Burrow efficiency",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Chase gravity and Higgins one-on-ones"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "AFC North race"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "pff"
-   ],
-   "topic": "Hendrickson vs Orlando Brown",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com",
-    "pff"
-   ],
-   "topic": "Lawrence and Mafe",
-   "stat_verdict": "contradicts"
-  },
-  {
-   "sources": [
-    "bengals-com",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Titans preview and Pollard",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn"
-   ],
-   "topic": "Tight end room after All"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "nfl-com",
-    "pff"
-   ],
-   "topic": "Run defence explosives and tackling",
-   "stat_verdict": "not testable yet"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "nfl-com"
-   ],
-   "topic": "Shotgun vs under centre",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ],
-   "topic": "Third-down defence"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn"
-   ],
-   "topic": "Run game efficiency",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn"
-   ],
-   "topic": "Trade deadline targets"
-  },
-  {
-   "sources": [
-    "locked-on"
-   ],
-   "topic": "Chase slot alignment",
-   "stat_verdict": "needs a new metric"
-  }
- ],
- "week": 8,
- "written": "2026-10-28",
- "opponent": "vs TEN"
+ "season": 2026
 }

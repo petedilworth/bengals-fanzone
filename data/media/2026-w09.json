@@ -1,4 +1,169 @@
 {
+ "opponent": "vs ATL",
+ "written": "2026-11-04",
+ "topics": [
+  {
+   "topic": "Burrow turnovers",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Chase and Higgins production",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Trap game and slow starts",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Dexter Lawrence and Mafe",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Cam Ward's career day",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Defence vs tight ends",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Howell injury and edge depth",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Falcons preview",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Madrid trip",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Run game efficiency",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Pass protection",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "local12",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Trade deadline targets",
+   "sources": [
+    "locked-on",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Back-seven trade needs",
+   "sources": [
+    "locked-on",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Jonathan Taylor price",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "AFC North race",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ]
+  }
+ ],
+ "week": 9,
  "sources": [
   {
    "url": "https://podcasts.apple.com/us/podcast/id1159723162",
@@ -49,170 +214,5 @@
    "id": "pff"
   }
  ],
- "season": 2026,
- "topics": [
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Burrow turnovers"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Chase and Higgins production"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Trap game and slow starts"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Dexter Lawrence and Mafe",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Cam Ward's career day"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Defence vs tight ends",
-   "stat_verdict": "needs a new metric"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Howell injury and edge depth"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Falcons preview",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Madrid trip"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Run game efficiency",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "local12",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Pass protection",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Trade deadline targets"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Back-seven trade needs"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Jonathan Taylor price",
-   "stat_verdict": "needs a new metric"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ],
-   "topic": "AFC North race"
-  }
- ],
- "week": 9,
- "written": "2026-11-04",
- "opponent": "vs ATL"
+ "season": 2026
 }

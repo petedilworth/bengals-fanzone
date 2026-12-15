@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-13T03:01:57+00:00",
+ "generated": "2026-12-15T08:46:17+00:00",
  "season": 2026,
  "team": "CIN",
  "status": {
   "pbp": {
-   "through_week": 13,
-   "team_through_week": 13,
-   "expected_week": 13,
+   "through_week": 14,
+   "team_through_week": 14,
+   "expected_week": 14,
    "pending": false
   },
   "ftn": {
    "through_week": 13,
    "team_through_week": 13,
-   "expected_week": 13,
-   "pending": false
+   "expected_week": 14,
+   "pending": true
   },
   "pfr_pass": {
    "through_week": 13,
    "team_through_week": 13,
-   "expected_week": 13,
-   "pending": false
+   "expected_week": 14,
+   "pending": true
   },
   "ngs_passing": {
-   "through_week": 13,
-   "team_through_week": 13,
-   "expected_week": 13,
+   "through_week": 14,
+   "team_through_week": 14,
+   "expected_week": 14,
    "pending": false
   }
  },
@@ -32,20 +32,20 @@
   6
  ],
  "next_opponent": {
-  "abbr": "KC",
-  "week": 14
+  "abbr": "CAR",
+  "week": 15
  },
  "protection": {
   "sack_rate": {
-   "value": 0.053,
-   "n": 486,
-   "sacks": 26,
-   "rank": 7,
+   "value": 0.054,
+   "n": 522,
+   "sacks": 28,
+   "rank": 9,
    "league": 0.066
   },
   "qb_fault_sacks": {
    "value": 8,
-   "n": 26,
+   "n": 28,
    "label": "FTN charted as QB fault"
   },
   "by_rushers": [
@@ -80,10 +80,10 @@
    "through_week": 13
   },
   "time_to_throw": {
-   "value": 2.73,
-   "n": 445,
+   "value": 2.75,
+   "n": 476,
    "league": 2.85,
-   "rank_fastest": 8
+   "rank_fastest": 6
   },
   "weekly": [
    {
@@ -205,6 +205,14 @@
     "pressures": 21,
     "blitzed": 16,
     "time_to_throw": 2.94
+   },
+   {
+    "week": 14,
+    "opp": "KC",
+    "dropbacks": 36,
+    "sacks": 2,
+    "epa": -0.041,
+    "time_to_throw": 3.01
    }
   ]
  },
@@ -213,31 +221,31 @@
    "n": 67,
    "epa": 0.074,
    "success": 0.507,
-   "rank": 18,
-   "league": 0.08
+   "rank": 17,
+   "league": 0.086
   },
   "no_play_action": {
-   "n": 419,
-   "epa": 0.225,
-   "success": 0.542,
-   "league": 0.03
+   "n": 455,
+   "epa": 0.204,
+   "success": 0.538,
+   "league": 0.033
   },
   "after_successful_run": {
-   "n": 44,
+   "n": 46,
    "epa": 0.396,
-   "success": 0.591,
-   "league": 0.089
+   "success": 0.609,
+   "league": 0.108
   },
   "after_failed_run": {
-   "n": 90,
-   "epa": 0.155,
-   "success": 0.522,
-   "league": 0.021
+   "n": 99,
+   "epa": 0.177,
+   "success": 0.535,
+   "league": 0.022
   },
   "after_pass": {
-   "n": 316,
-   "epa": 0.185,
-   "success": 0.535
+   "n": 340,
+   "epa": 0.155,
+   "success": 0.526
   },
   "weekly": [
    {
@@ -335,6 +343,12 @@
     "epa": -0.126,
     "pa_n": 9,
     "pa_epa": 0.082
+   },
+   {
+    "week": 14,
+    "opp": "KC",
+    "dropbacks": 36,
+    "epa": -0.041
    }
   ]
  },
@@ -342,83 +356,83 @@
   "gaps": [
    {
     "gap": "left end",
-    "n": 11,
-    "epa": -0.61,
-    "success": 0.273,
-    "ypc": 2.5,
-    "league_success": 0.447,
-    "league_epa": 0.02,
-    "rank": 31
+    "n": 17,
+    "epa": -0.454,
+    "success": 0.294,
+    "ypc": 3.1,
+    "league_success": 0.444,
+    "league_epa": 0.017,
+    "rank": 30
    },
    {
     "gap": "left tackle",
-    "n": 32,
-    "epa": -0.084,
-    "success": 0.344,
-    "ypc": 3.8,
-    "league_success": 0.399,
+    "n": 34,
+    "epa": -0.061,
+    "success": 0.353,
+    "ypc": 4.2,
+    "league_success": 0.404,
     "league_epa": -0.027,
-    "rank": 25
+    "rank": 23
    },
    {
     "gap": "left guard",
-    "n": 44,
-    "epa": 0.007,
-    "success": 0.432,
-    "ypc": 4.0,
+    "n": 48,
+    "epa": -0.017,
+    "success": 0.417,
+    "ypc": 3.9,
     "league_success": 0.406,
     "league_epa": -0.049,
-    "rank": 9
+    "rank": 10
    },
    {
     "gap": "middle",
-    "n": 76,
-    "epa": -0.115,
-    "success": 0.395,
-    "ypc": 3.8,
-    "league_success": 0.447,
-    "league_epa": -0.047,
+    "n": 80,
+    "epa": -0.096,
+    "success": 0.4,
+    "ypc": 3.7,
+    "league_success": 0.451,
+    "league_epa": -0.04,
     "rank": 28
    },
    {
     "gap": "right guard",
-    "n": 38,
-    "epa": 0.057,
-    "success": 0.447,
-    "ypc": 3.9,
+    "n": 44,
+    "epa": 0.027,
+    "success": 0.409,
+    "ypc": 3.5,
     "league_success": 0.405,
-    "league_epa": -0.042,
-    "rank": 9
+    "league_epa": -0.04,
+    "rank": 18
    },
    {
     "gap": "right tackle",
-    "n": 23,
-    "epa": -0.075,
-    "success": 0.391,
-    "ypc": 3.2,
-    "league_success": 0.403,
-    "league_epa": -0.005,
-    "rank": 21
+    "n": 27,
+    "epa": -0.05,
+    "success": 0.407,
+    "ypc": 3.7,
+    "league_success": 0.409,
+    "league_epa": -0.002,
+    "rank": 19
    },
    {
     "gap": "right end",
-    "n": 14,
-    "epa": -0.053,
-    "success": 0.429,
-    "ypc": 3.7,
-    "league_success": 0.438,
-    "league_epa": 0.005,
-    "rank": 15
+    "n": 15,
+    "epa": -0.004,
+    "success": 0.467,
+    "ypc": 4.2,
+    "league_success": 0.435,
+    "league_epa": 0.006,
+    "rank": 12
    }
   ],
   "overall": {
-   "n": 238,
-   "epa": -0.076,
-   "success": 0.399,
-   "ypc": 3.7,
-   "league_success": 0.425,
+   "n": 265,
+   "epa": -0.07,
+   "success": 0.396,
+   "ypc": 3.8,
+   "league_success": 0.427,
    "league_ypc": 4.1,
-   "rank": 24
+   "rank": 27
   },
   "weekly": [
    {
@@ -504,6 +518,13 @@
     "n": 17,
     "success": 0.412,
     "ypc": 3.6
+   },
+   {
+    "week": 14,
+    "opp": "KC",
+    "n": 27,
+    "success": 0.37,
+    "ypc": 4.1
    }
   ]
  },
@@ -511,168 +532,175 @@
   "gaps": [
    {
     "gap": "left end",
-    "n": 48,
-    "epa": -0.051,
-    "success": 0.375,
-    "ypc": 4.5,
-    "league_success": 0.447,
-    "league_epa": 0.02,
-    "rank": 7
+    "n": 31,
+    "epa": 0.026,
+    "success": 0.452,
+    "ypc": 4.3,
+    "league_success": 0.444,
+    "league_epa": 0.017,
+    "rank": 18
    },
    {
     "gap": "left tackle",
-    "n": 26,
-    "epa": 0.024,
-    "success": 0.346,
-    "ypc": 3.4,
-    "league_success": 0.399,
+    "n": 32,
+    "epa": -0.014,
+    "success": 0.406,
+    "ypc": 4.7,
+    "league_success": 0.404,
     "league_epa": -0.027,
-    "rank": 13
+    "rank": 17
    },
    {
     "gap": "left guard",
-    "n": 28,
-    "epa": -0.0,
-    "success": 0.357,
-    "ypc": 3.9,
+    "n": 39,
+    "epa": 0.007,
+    "success": 0.308,
+    "ypc": 4.4,
     "league_success": 0.406,
     "league_epa": -0.049,
-    "rank": 10
+    "rank": 3
    },
    {
     "gap": "middle",
-    "n": 96,
-    "epa": -0.099,
-    "success": 0.438,
-    "ypc": 3.7,
-    "league_success": 0.447,
-    "league_epa": -0.047,
-    "rank": 11
-   },
-   {
-    "gap": "right guard",
-    "n": 29,
-    "epa": -0.104,
-    "success": 0.379,
-    "ypc": 3.0,
-    "league_success": 0.405,
-    "league_epa": -0.042,
-    "rank": 13
-   },
-   {
-    "gap": "right tackle",
-    "n": 30,
-    "epa": -0.065,
-    "success": 0.433,
-    "ypc": 2.8,
-    "league_success": 0.403,
-    "league_epa": -0.005,
+    "n": 91,
+    "epa": -0.024,
+    "success": 0.473,
+    "ypc": 4.1,
+    "league_success": 0.451,
+    "league_epa": -0.04,
     "rank": 23
    },
    {
-    "gap": "right end",
-    "n": 39,
-    "epa": -0.103,
-    "success": 0.359,
-    "ypc": 3.6,
-    "league_success": 0.438,
-    "league_epa": 0.005,
+    "gap": "right guard",
+    "n": 34,
+    "epa": 0.108,
+    "success": 0.294,
+    "ypc": 6.0,
+    "league_success": 0.405,
+    "league_epa": -0.04,
     "rank": 6
+   },
+   {
+    "gap": "right tackle",
+    "n": 49,
+    "epa": 0.084,
+    "success": 0.388,
+    "ypc": 5.2,
+    "league_success": 0.409,
+    "league_epa": -0.002,
+    "rank": 16
+   },
+   {
+    "gap": "right end",
+    "n": 30,
+    "epa": 0.143,
+    "success": 0.533,
+    "ypc": 4.8,
+    "league_success": 0.435,
+    "league_epa": 0.006,
+    "rank": 27
    }
   ],
   "overall": {
-   "n": 296,
-   "epa": -0.069,
-   "success": 0.395,
-   "ypc": 3.6,
-   "league_success": 0.425,
+   "n": 306,
+   "epa": 0.035,
+   "success": 0.415,
+   "ypc": 4.7,
+   "league_success": 0.427,
    "league_ypc": 4.1,
-   "rank": 7
+   "rank": 13
   },
   "weekly": [
    {
     "week": 1,
-    "opp": "DEN",
-    "n": 12,
-    "success": 0.25,
-    "ypc": 4.9
+    "opp": "CHI",
+    "n": 32,
+    "success": 0.469,
+    "ypc": 7.2
    },
    {
     "week": 2,
-    "opp": "IND",
-    "n": 30,
-    "success": 0.5,
-    "ypc": 3.7
+    "opp": "ATL",
+    "n": 28,
+    "success": 0.286,
+    "ypc": 4.3
    },
    {
     "week": 3,
-    "opp": "MIA",
-    "n": 25,
-    "success": 0.2,
-    "ypc": 3.0
+    "opp": "CLE",
+    "n": 23,
+    "success": 0.348,
+    "ypc": 3.9
    },
    {
     "week": 4,
-    "opp": "LV",
-    "n": 26,
-    "success": 0.385,
-    "ypc": 2.8
+    "opp": "DET",
+    "n": 15,
+    "success": 0.4,
+    "ypc": 3.1
    },
    {
     "week": 6,
-    "opp": "LAC",
-    "n": 19,
-    "success": 0.211,
-    "ypc": 2.8
+    "opp": "PHI",
+    "n": 12,
+    "success": 0.417,
+    "ypc": 2.9
    },
    {
     "week": 7,
-    "opp": "SEA",
-    "n": 39,
-    "success": 0.385,
-    "ypc": 3.5
+    "opp": "TB",
+    "n": 47,
+    "success": 0.553,
+    "ypc": 5.6
    },
    {
     "week": 8,
-    "opp": "DEN",
-    "n": 21,
-    "success": 0.476,
-    "ypc": 3.5
+    "opp": "GB",
+    "n": 26,
+    "success": 0.385,
+    "ypc": 2.5
    },
    {
     "week": 9,
-    "opp": "NYJ",
-    "n": 24,
-    "success": 0.458,
-    "ypc": 4.1
+    "opp": "DEN",
+    "n": 25,
+    "success": 0.32,
+    "ypc": 3.3
    },
    {
     "week": 10,
-    "opp": "ATL",
+    "opp": "NO",
     "n": 17,
-    "success": 0.412,
-    "ypc": 4.4
+    "success": 0.235,
+    "ypc": 1.4
    },
    {
     "week": 11,
-    "opp": "ARI",
-    "n": 19,
-    "success": 0.474,
-    "ypc": 3.7
+    "opp": "BAL",
+    "n": 22,
+    "success": 0.5,
+    "ypc": 7.1
    },
    {
     "week": 12,
-    "opp": "BUF",
-    "n": 40,
-    "success": 0.5,
-    "ypc": 3.2
+    "opp": "TB",
+    "n": 15,
+    "success": 0.6,
+    "ypc": 9.6
    },
    {
     "week": 13,
-    "opp": "LA",
-    "n": 24,
-    "success": 0.333,
-    "ypc": 5.2
+    "opp": "MIN",
+    "n": 28,
+    "success": 0.429,
+    "ypc": 4.9
+   },
+   {
+    "week": 14,
+    "opp": "NO",
+    "n": 16,
+    "success": 0.312,
+    "ypc": 2.4
    }
   ]
  },
@@ -680,30 +708,30 @@
   "gaps": [
    {
     "gap": "left end",
-    "n": 36,
-    "epa": 0.268,
-    "success": 0.472,
-    "ypc": 7.0,
-    "league_success": 0.447,
-    "league_epa": 0.02,
+    "n": 40,
+    "epa": 0.26,
+    "success": 0.475,
+    "ypc": 6.7,
+    "league_success": 0.444,
+    "league_epa": 0.017,
     "rank": 22
    },
    {
     "gap": "left tackle",
-    "n": 35,
-    "epa": -0.114,
-    "success": 0.314,
-    "ypc": 3.6,
-    "league_success": 0.399,
+    "n": 37,
+    "epa": -0.113,
+    "success": 0.324,
+    "ypc": 3.5,
+    "league_success": 0.404,
     "league_epa": -0.027,
-    "rank": 5
+    "rank": 6
    },
    {
     "gap": "left guard",
-    "n": 41,
-    "epa": -0.105,
-    "success": 0.317,
-    "ypc": 3.8,
+    "n": 44,
+    "epa": -0.109,
+    "success": 0.318,
+    "ypc": 3.7,
     "league_success": 0.406,
     "league_epa": -0.049,
     "rank": 5
@@ -714,49 +742,49 @@
     "epa": -0.02,
     "success": 0.483,
     "ypc": 4.0,
-    "league_success": 0.447,
-    "league_epa": -0.047,
+    "league_success": 0.451,
+    "league_epa": -0.04,
     "rank": 25
    },
    {
     "gap": "right guard",
-    "n": 34,
-    "epa": -0.155,
-    "success": 0.353,
-    "ypc": 3.5,
+    "n": 37,
+    "epa": -0.157,
+    "success": 0.351,
+    "ypc": 3.4,
     "league_success": 0.405,
-    "league_epa": -0.042,
+    "league_epa": -0.04,
     "rank": 11
    },
    {
     "gap": "right tackle",
-    "n": 32,
-    "epa": 0.048,
-    "success": 0.438,
-    "ypc": 4.8,
-    "league_success": 0.403,
-    "league_epa": -0.005,
-    "rank": 25
+    "n": 38,
+    "epa": 0.094,
+    "success": 0.474,
+    "ypc": 4.6,
+    "league_success": 0.409,
+    "league_epa": -0.002,
+    "rank": 26
    },
    {
     "gap": "right end",
-    "n": 23,
-    "epa": -0.05,
-    "success": 0.478,
-    "ypc": 4.7,
-    "league_success": 0.438,
-    "league_epa": 0.005,
-    "rank": 20
+    "n": 26,
+    "epa": -0.076,
+    "success": 0.462,
+    "ypc": 4.3,
+    "league_success": 0.435,
+    "league_epa": 0.006,
+    "rank": 19
    }
   ],
   "overall": {
-   "n": 261,
-   "epa": -0.018,
-   "success": 0.41,
-   "ypc": 4.4,
-   "league_success": 0.425,
+   "n": 282,
+   "epa": -0.014,
+   "success": 0.415,
+   "ypc": 4.3,
+   "league_success": 0.427,
    "league_ypc": 4.1,
-   "rank": 11
+   "rank": 12
   },
   "weekly": [
    {
@@ -842,6 +870,13 @@
     "n": 23,
     "success": 0.522,
     "ypc": 4.8
+   },
+   {
+    "week": 14,
+    "opp": "KC",
+    "n": 21,
+    "success": 0.476,
+    "ypc": 3.1
    }
   ]
  },

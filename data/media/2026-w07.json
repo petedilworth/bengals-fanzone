@@ -1,4 +1,145 @@
 {
+ "opponent": "at BAL",
+ "written": "2026-10-21",
+ "topics": [
+  {
+   "topic": "Lamar Jackson containment",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "AFC North race",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Ravens run game vs Henry",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Dexter Lawrence impact",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Hudson and Bozeman replacements",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12"
+   ]
+  },
+  {
+   "topic": "Safety depth returning",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "ringer",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Special teams miscues",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Ravens offensive line and penalties",
+   "sources": [
+    "locked-on",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Offensive line vs Ravens rush",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ]
+  },
+  {
+   "topic": "Run defence explosives and tackling",
+   "stat_verdict": "supports",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Trade deadline targets",
+   "sources": [
+    "locked-on",
+    "espn",
+    "pff"
+   ]
+  },
+  {
+   "topic": "Ravens late-game collapses",
+   "sources": [
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Chase slot alignment",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "locked-on",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Blitz rate and dime usage",
+   "stat_verdict": "needs a new metric",
+   "sources": [
+    "bengals-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Run game efficiency",
+   "stat_verdict": "contradicts",
+   "sources": [
+    "locked-on",
+    "espn"
+   ]
+  }
+ ],
+ "week": 7,
  "sources": [
   {
    "url": "https://podcasts.apple.com/us/podcast/id1159723162",
@@ -49,146 +190,5 @@
    "id": "pff"
   }
  ],
- "season": 2026,
- "topics": [
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Lamar Jackson containment"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "AFC North race"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Ravens run game vs Henry"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Dexter Lawrence impact",
-   "stat_verdict": "needs a new metric"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12"
-   ],
-   "topic": "Hudson and Bozeman replacements"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "ringer",
-    "pff"
-   ],
-   "topic": "Safety depth returning"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Special teams miscues"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Ravens offensive line and penalties"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ],
-   "topic": "Offensive line vs Ravens rush",
-   "stat_verdict": "needs a new metric"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "ringer"
-   ],
-   "topic": "Run defence explosives and tackling",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn",
-    "pff"
-   ],
-   "topic": "Trade deadline targets"
-  },
-  {
-   "sources": [
-    "espn",
-    "nfl-com"
-   ],
-   "topic": "Ravens late-game collapses"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "nfl-com"
-   ],
-   "topic": "Chase slot alignment",
-   "stat_verdict": "needs a new metric"
-  },
-  {
-   "sources": [
-    "bengals-com",
-    "ringer"
-   ],
-   "topic": "Blitz rate and dime usage",
-   "stat_verdict": "needs a new metric"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "espn"
-   ],
-   "topic": "Run game efficiency",
-   "stat_verdict": "contradicts"
-  }
- ],
- "week": 7,
- "written": "2026-10-21",
- "opponent": "at BAL"
+ "season": 2026
 }
