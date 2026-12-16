@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:46:17+00:00",
+ "generated": "2026-12-16T20:20:41+00:00",
  "season": 2026,
  "team": "CIN",
  "status": {
@@ -10,16 +10,16 @@
    "pending": false
   },
   "ftn": {
-   "through_week": 13,
-   "team_through_week": 13,
+   "through_week": 14,
+   "team_through_week": 14,
    "expected_week": 14,
-   "pending": true
+   "pending": false
   },
   "pfr_pass": {
-   "through_week": 13,
-   "team_through_week": 13,
+   "through_week": 14,
+   "team_through_week": 14,
    "expected_week": 14,
-   "pending": true
+   "pending": false
   },
   "ngs_passing": {
    "through_week": 14,
@@ -58,26 +58,26 @@
    },
    {
     "label": "4",
-    "n": 337,
-    "epa": 0.226,
-    "sacks": 14,
-    "sack_rate": 0.042
+    "n": 367,
+    "epa": 0.213,
+    "sacks": 15,
+    "sack_rate": 0.041
    },
    {
     "label": "5 or more",
-    "n": 141,
-    "epa": 0.142,
-    "sacks": 12,
-    "sack_rate": 0.085
+    "n": 147,
+    "epa": 0.114,
+    "sacks": 13,
+    "sack_rate": 0.088
    }
   ],
   "pressure_rate": {
    "value": 0.247,
-   "n": 486,
-   "pressures": 120,
-   "rank": 24,
+   "n": 522,
+   "pressures": 129,
+   "rank": 26,
    "league": 0.222,
-   "through_week": 13
+   "through_week": 14
   },
   "time_to_throw": {
    "value": 2.75,
@@ -212,22 +212,24 @@
     "dropbacks": 36,
     "sacks": 2,
     "epa": -0.041,
+    "pressures": 9,
+    "blitzed": 8,
     "time_to_throw": 3.01
    }
   ]
  },
  "run_sets_up_pass": {
   "play_action": {
-   "n": 67,
-   "epa": 0.074,
-   "success": 0.507,
-   "rank": 17,
-   "league": 0.086
+   "n": 73,
+   "epa": 0.104,
+   "success": 0.521,
+   "rank": 14,
+   "league": 0.087
   },
   "no_play_action": {
-   "n": 455,
-   "epa": 0.204,
-   "success": 0.538,
+   "n": 449,
+   "epa": 0.2,
+   "success": 0.537,
    "league": 0.033
   },
   "after_successful_run": {
@@ -348,7 +350,9 @@
     "week": 14,
     "opp": "KC",
     "dropbacks": 36,
-    "epa": -0.041
+    "epa": -0.041,
+    "pa_n": 6,
+    "pa_epa": 0.448
    }
   ]
  },

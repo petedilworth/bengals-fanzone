@@ -1,271 +1,271 @@
 {
- "opponent": "vs KC",
- "written": "2026-12-12",
- "topics": [
-  {
-   "topic": "Browns loss",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ]
-  },
-  {
-   "topic": "Pass protection and the blitz",
-   "stat_verdict": "supports",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ]
-  },
-  {
-   "topic": "Run game",
-   "stat_verdict": "supports",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "Chase's 23 targets and milestones",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "ringer",
-    "pff"
-   ]
-  },
-  {
-   "topic": "Higgins' hamstring and return",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "Chiefs preview",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer",
-    "pff"
-   ]
-  },
-  {
-   "topic": "Sanders and the scramble",
-   "stat_verdict": "needs a new metric",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "AFC North race and seeding",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "Taylor's decisions",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn"
-   ]
-  },
-  {
-   "topic": "Weather",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "Chiefs man coverage and Spagnuolo",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "pff"
-   ]
-  },
-  {
-   "topic": "Mahomes",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com"
-   ]
-  },
-  {
-   "topic": "Chiefs run game and screens",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "nfl-com"
-   ]
-  },
-  {
-   "topic": "Run defence",
-   "sources": [
-    "locked-on",
-    "local12",
-    "espn",
-    "nfl-com"
-   ]
-  },
-  {
-   "topic": "Slot coverage and Newton",
-   "stat_verdict": "needs a new metric",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "Brown's role",
-   "sources": [
-    "locked-on",
-    "local12",
-    "espn",
-    "pff"
-   ]
-  },
-  {
-   "topic": "Mafe",
-   "stat_verdict": "supports",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "espn"
-   ]
-  },
-  {
-   "topic": "Knight's knee",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "nfl-com"
-   ]
-  },
-  {
-   "topic": "Burrow's ankle and ribs",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn"
-   ]
-  },
-  {
-   "topic": "MVP race",
-   "sources": [
-    "espn",
-    "nfl-com",
-    "ringer"
-   ]
-  }
- ],
- "week": 14,
  "sources": [
   {
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "type": "podcast",
    "name": "Locked On Bengals",
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
    "id": "locked-on"
   },
   {
-   "url": "https://www.bengals.com/news/",
-   "type": "beat",
    "name": "Bengals.com",
+   "type": "beat",
+   "url": "https://www.bengals.com/news/",
    "id": "bengals-com"
   },
   {
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "type": "beat",
    "name": "WCPO",
+   "type": "beat",
+   "url": "https://www.wcpo.com/sports/football/bengals",
    "id": "wcpo"
   },
   {
-   "url": "https://local12.com/sports/bengals",
-   "type": "beat",
    "name": "Local 12",
+   "type": "beat",
+   "url": "https://local12.com/sports/bengals",
    "id": "local12"
   },
   {
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "type": "national",
    "name": "ESPN",
+   "type": "national",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
    "id": "espn"
   },
   {
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "type": "national",
    "name": "NFL.com",
+   "type": "national",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
    "id": "nfl-com"
   },
   {
-   "url": "https://www.theringer.com/nfl",
-   "type": "national",
    "name": "The Ringer",
+   "type": "national",
+   "url": "https://www.theringer.com/nfl",
    "id": "ringer"
   },
   {
-   "url": "https://www.pff.com/nfl",
-   "type": "national",
    "name": "PFF",
+   "type": "national",
+   "url": "https://www.pff.com/nfl",
    "id": "pff"
   }
  ],
- "season": 2026
+ "topics": [
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Browns loss"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Pass protection and the blitz"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Run game"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Chase's 23 targets and milestones"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "topic": "Higgins' hamstring and return"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer",
+    "pff"
+   ],
+   "topic": "Chiefs preview"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "stat_verdict": "needs a new metric",
+   "topic": "Sanders and the scramble"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "topic": "AFC North race and seeding"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn"
+   ],
+   "topic": "Taylor's decisions"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "topic": "Weather"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "pff"
+   ],
+   "topic": "Chiefs man coverage and Spagnuolo"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "topic": "Mahomes"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com"
+   ],
+   "topic": "Chiefs run game and screens"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "local12",
+    "espn",
+    "nfl-com"
+   ],
+   "topic": "Run defence"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "ringer"
+   ],
+   "stat_verdict": "needs a new metric",
+   "topic": "Slot coverage and Newton"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "local12",
+    "espn",
+    "pff"
+   ],
+   "topic": "Brown's role"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "espn"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Mafe"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "nfl-com"
+   ],
+   "topic": "Knight's knee"
+  },
+  {
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn"
+   ],
+   "topic": "Burrow's ankle and ribs"
+  },
+  {
+   "sources": [
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "topic": "MVP race"
+  }
+ ],
+ "written": "2026-12-12",
+ "season": 2026,
+ "week": 14,
+ "opponent": "vs KC"
 }
