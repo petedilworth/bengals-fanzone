@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "record": "9–4",
+  "record": "9–5",
   "games": [
     {
       "week": 1,
@@ -125,7 +125,9 @@
       "date": "Dec 20",
       "opp": "CAR",
       "home": false,
-      "time": "1:00 pm"
+      "time": "1:00 pm",
+      "result": "L",
+      "score": "20–45"
     },
     {
       "week": 16,
