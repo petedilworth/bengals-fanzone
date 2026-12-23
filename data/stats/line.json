@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:19:49+00:00",
+ "generated": "2026-12-23T17:58:00+00:00",
  "season": 2026,
  "team": "CIN",
  "status": {
@@ -10,16 +10,16 @@
    "pending": false
   },
   "ftn": {
-   "through_week": 14,
-   "team_through_week": 14,
+   "through_week": 15,
+   "team_through_week": 15,
    "expected_week": 15,
-   "pending": true
+   "pending": false
   },
   "pfr_pass": {
-   "through_week": 14,
-   "team_through_week": 14,
+   "through_week": 15,
+   "team_through_week": 15,
    "expected_week": 15,
-   "pending": true
+   "pending": false
   },
   "ngs_passing": {
    "through_week": 15,
@@ -51,33 +51,33 @@
   "by_rushers": [
    {
     "label": "3 or fewer",
-    "n": 8,
-    "epa": 0.354,
+    "n": 9,
+    "epa": 0.387,
     "sacks": 0,
     "sack_rate": 0.0
    },
    {
     "label": "4",
-    "n": 367,
-    "epa": 0.213,
-    "sacks": 15,
+    "n": 394,
+    "epa": 0.199,
+    "sacks": 16,
     "sack_rate": 0.041
    },
    {
     "label": "5 or more",
-    "n": 147,
-    "epa": 0.114,
+    "n": 160,
+    "epa": 0.109,
     "sacks": 13,
-    "sack_rate": 0.088
+    "sack_rate": 0.081
    }
   ],
   "pressure_rate": {
-   "value": 0.247,
-   "n": 522,
-   "pressures": 129,
-   "rank": 26,
-   "league": 0.222,
-   "through_week": 14
+   "value": 0.238,
+   "n": 563,
+   "pressures": 134,
+   "rank": 24,
+   "league": 0.223,
+   "through_week": 15
   },
   "time_to_throw": {
    "value": 2.76,
@@ -222,35 +222,37 @@
     "dropbacks": 41,
     "sacks": 1,
     "epa": 0.04,
+    "pressures": 5,
+    "blitzed": 13,
     "time_to_throw": 2.8
    }
   ]
  },
  "run_sets_up_pass": {
   "play_action": {
-   "n": 73,
-   "epa": 0.104,
-   "success": 0.521,
-   "rank": 15,
-   "league": 0.086
+   "n": 77,
+   "epa": 0.133,
+   "success": 0.532,
+   "rank": 10,
+   "league": 0.08
   },
   "no_play_action": {
-   "n": 490,
-   "epa": 0.187,
-   "success": 0.531,
-   "league": 0.035
+   "n": 486,
+   "epa": 0.183,
+   "success": 0.529,
+   "league": 0.036
   },
   "after_successful_run": {
    "n": 55,
    "epa": 0.432,
    "success": 0.636,
-   "league": 0.096
+   "league": 0.093
   },
   "after_failed_run": {
    "n": 106,
    "epa": 0.147,
    "success": 0.509,
-   "league": 0.032
+   "league": 0.033
   },
   "after_pass": {
    "n": 365,
@@ -366,7 +368,9 @@
     "week": 15,
     "opp": "CAR",
     "dropbacks": 41,
-    "epa": 0.04
+    "epa": 0.04,
+    "pa_n": 4,
+    "pa_epa": 0.649
    }
   ]
  },
@@ -379,7 +383,7 @@
     "success": 0.368,
     "ypc": 3.8,
     "league_success": 0.445,
-    "league_epa": 0.016,
+    "league_epa": 0.015,
     "rank": 28
    },
    {
@@ -388,7 +392,7 @@
     "epa": -0.037,
     "success": 0.395,
     "ypc": 4.4,
-    "league_success": 0.398,
+    "league_success": 0.399,
     "league_epa": -0.03,
     "rank": 16
    },
@@ -399,7 +403,7 @@
     "success": 0.431,
     "ypc": 4.0,
     "league_success": 0.41,
-    "league_epa": -0.046,
+    "league_epa": -0.045,
     "rank": 9
    },
    {
@@ -409,8 +413,8 @@
     "success": 0.412,
     "ypc": 3.7,
     "league_success": 0.448,
-    "league_epa": -0.041,
-    "rank": 26
+    "league_epa": -0.04,
+    "rank": 25
    },
    {
     "gap": "right guard",
@@ -418,8 +422,8 @@
     "epa": 0.032,
     "success": 0.422,
     "ypc": 3.6,
-    "league_success": 0.405,
-    "league_epa": -0.034,
+    "league_success": 0.407,
+    "league_epa": -0.032,
     "rank": 13
    },
    {
@@ -428,8 +432,8 @@
     "epa": -0.048,
     "success": 0.387,
     "ypc": 3.8,
-    "league_success": 0.405,
-    "league_epa": 0.004,
+    "league_success": 0.406,
+    "league_epa": 0.003,
     "rank": 23
    },
    {
@@ -438,8 +442,8 @@
     "epa": -0.004,
     "success": 0.467,
     "ypc": 4.2,
-    "league_success": 0.433,
-    "league_epa": 0.006,
+    "league_success": 0.432,
+    "league_epa": 0.007,
     "rank": 12
    }
   ],
@@ -562,7 +566,7 @@
     "success": 0.447,
     "ypc": 7.2,
     "league_success": 0.445,
-    "league_epa": 0.016,
+    "league_epa": 0.015,
     "rank": 18
    },
    {
@@ -571,7 +575,7 @@
     "epa": 0.095,
     "success": 0.554,
     "ypc": 5.4,
-    "league_success": 0.398,
+    "league_success": 0.399,
     "league_epa": -0.03,
     "rank": 32
    },
@@ -582,7 +586,7 @@
     "success": 0.432,
     "ypc": 5.1,
     "league_success": 0.41,
-    "league_epa": -0.046,
+    "league_epa": -0.045,
     "rank": 22
    },
    {
@@ -592,7 +596,7 @@
     "success": 0.505,
     "ypc": 4.3,
     "league_success": 0.448,
-    "league_epa": -0.041,
+    "league_epa": -0.04,
     "rank": 30
    },
    {
@@ -601,8 +605,8 @@
     "epa": -0.148,
     "success": 0.419,
     "ypc": 4.0,
-    "league_success": 0.405,
-    "league_epa": -0.034,
+    "league_success": 0.407,
+    "league_epa": -0.032,
     "rank": 19
    },
    {
@@ -611,8 +615,8 @@
     "epa": -0.083,
     "success": 0.31,
     "ypc": 4.2,
-    "league_success": 0.405,
-    "league_epa": 0.004,
+    "league_success": 0.406,
+    "league_epa": 0.003,
     "rank": 5
    },
    {
@@ -621,8 +625,8 @@
     "epa": -0.133,
     "success": 0.433,
     "ypc": 3.7,
-    "league_success": 0.433,
-    "league_epa": 0.006,
+    "league_success": 0.432,
+    "league_epa": 0.007,
     "rank": 15
    }
   ],
@@ -745,7 +749,7 @@
     "success": 0.467,
     "ypc": 6.5,
     "league_success": 0.445,
-    "league_epa": 0.016,
+    "league_epa": 0.015,
     "rank": 20
    },
    {
@@ -754,7 +758,7 @@
     "epa": -0.08,
     "success": 0.326,
     "ypc": 4.0,
-    "league_success": 0.398,
+    "league_success": 0.399,
     "league_epa": -0.03,
     "rank": 8
    },
@@ -765,7 +769,7 @@
     "success": 0.311,
     "ypc": 3.7,
     "league_success": 0.41,
-    "league_epa": -0.046,
+    "league_epa": -0.045,
     "rank": 2
    },
    {
@@ -775,8 +779,8 @@
     "success": 0.477,
     "ypc": 4.0,
     "league_success": 0.448,
-    "league_epa": -0.041,
-    "rank": 25
+    "league_epa": -0.04,
+    "rank": 24
    },
    {
     "gap": "right guard",
@@ -784,8 +788,8 @@
     "epa": -0.175,
     "success": 0.317,
     "ypc": 3.3,
-    "league_success": 0.405,
-    "league_epa": -0.034,
+    "league_success": 0.407,
+    "league_epa": -0.032,
     "rank": 8
    },
    {
@@ -794,9 +798,9 @@
     "epa": 0.061,
     "success": 0.45,
     "ypc": 4.5,
-    "league_success": 0.405,
-    "league_epa": 0.004,
-    "rank": 22
+    "league_success": 0.406,
+    "league_epa": 0.003,
+    "rank": 21
    },
    {
     "gap": "right end",
@@ -804,8 +808,8 @@
     "epa": 0.019,
     "success": 0.455,
     "ypc": 4.5,
-    "league_success": 0.433,
-    "league_epa": 0.006,
+    "league_success": 0.432,
+    "league_epa": 0.007,
     "rank": 18
    }
   ],
@@ -816,7 +820,7 @@
    "ypc": 4.4,
    "league_success": 0.425,
    "league_ypc": 4.1,
-   "rank": 10
+   "rank": 9
   },
   "weekly": [
    {

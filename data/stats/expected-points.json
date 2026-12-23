@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:19:49+00:00",
+ "generated": "2026-12-23T17:58:00+00:00",
  "season": 2026,
  "team": "CIN",
  "opponent": "IND",
@@ -8,25 +8,25 @@
    "label": "1st-and-10 at your own 25",
    "why": "Where most drives start after a touchback.",
    "ep": 1.0,
-   "n": 1981
+   "n": 1985
   },
   {
    "label": "3rd-and-8 at your own 30",
    "why": "The passing down a pass rush wants to force.",
    "ep": 0.2,
-   "n": 247
+   "n": 249
   },
   {
    "label": "3rd-and-2 near midfield",
    "why": "Short yardage: run it or throw it quick.",
    "ep": 1.9,
-   "n": 299
+   "n": 302
   },
   {
    "label": "1st-and-10 at the opponent's 25",
    "why": "The edge of field-goal range.",
    "ep": 3.9,
-   "n": 1154
+   "n": 1156
   },
   {
    "label": "1st-and-goal at the 5",
