@@ -1,49 +1,14 @@
 {
- "written": "2026-10-14",
  "opponent": "Bye, next at BAL",
- "week": 6,
- "sources": [
-  {
-   "name": "Locked On Bengals",
-   "type": "podcast",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "id": "locked-on"
-  },
-  {
-   "name": "ESPN",
-   "type": "national",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "id": "espn"
-  },
-  {
-   "name": "NFL.com",
-   "type": "national",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "id": "nfl-com"
-  },
-  {
-   "name": "The Ringer",
-   "type": "national",
-   "url": "https://www.theringer.com/nfl",
-   "id": "ringer"
-  },
-  {
-   "name": "PFF",
-   "type": "national",
-   "url": "https://www.pff.com/nfl",
-   "id": "pff"
-  }
- ],
- "season": 2026,
  "topics": [
   {
+   "stat_verdict": "supports",
    "topic": "Shotgun vs under centre",
    "sources": [
     "locked-on",
     "espn",
     "ringer"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
    "topic": "Chase Brown slump",
@@ -55,21 +20,21 @@
    ]
   },
   {
+   "stat_verdict": "needs a new metric",
    "topic": "Perine downhill role",
    "sources": [
     "locked-on",
     "espn",
     "nfl-com"
-   ],
-   "stat_verdict": "needs a new metric"
+   ]
   },
   {
+   "stat_verdict": "supports",
    "topic": "Offensive line run blocking",
    "sources": [
     "locked-on",
     "espn"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
    "topic": "Hudson injury, Endries role",
@@ -105,32 +70,32 @@
    ]
   },
   {
+   "stat_verdict": "needs a new metric",
    "topic": "Second-and-long play calling",
    "sources": [
     "locked-on"
-   ],
-   "stat_verdict": "needs a new metric"
+   ]
   },
   {
+   "stat_verdict": "contradicts",
    "topic": "Pass protection vs quick release",
    "sources": [
     "locked-on"
-   ],
-   "stat_verdict": "contradicts"
+   ]
   },
   {
+   "stat_verdict": "supports",
    "topic": "Explosive runs allowed",
    "sources": [
     "locked-on"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
+   "stat_verdict": "needs a new metric",
    "topic": "Dexter Lawrence off-field drop",
    "sources": [
     "locked-on"
-   ],
-   "stat_verdict": "needs a new metric"
+   ]
   },
   {
    "topic": "Secondary communication",
@@ -144,5 +109,40 @@
     "locked-on"
    ]
   }
- ]
+ ],
+ "season": 2026,
+ "sources": [
+  {
+   "type": "podcast",
+   "id": "locked-on",
+   "name": "Locked On Bengals",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+  },
+  {
+   "type": "national",
+   "id": "espn",
+   "name": "ESPN",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+  },
+  {
+   "type": "national",
+   "id": "nfl-com",
+   "name": "NFL.com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+  },
+  {
+   "type": "national",
+   "id": "ringer",
+   "name": "The Ringer",
+   "url": "https://www.theringer.com/nfl"
+  },
+  {
+   "type": "national",
+   "id": "pff",
+   "name": "PFF",
+   "url": "https://www.pff.com/nfl"
+  }
+ ],
+ "written": "2026-10-14",
+ "week": 6
 }

@@ -1,58 +1,5 @@
 {
- "written": "2026-11-04",
  "opponent": "vs ATL",
- "week": 9,
- "sources": [
-  {
-   "name": "Locked On Bengals",
-   "type": "podcast",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "id": "locked-on"
-  },
-  {
-   "name": "Bengals.com",
-   "type": "beat",
-   "url": "https://www.bengals.com/news/",
-   "id": "bengals-com"
-  },
-  {
-   "name": "WCPO",
-   "type": "beat",
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "id": "wcpo"
-  },
-  {
-   "name": "Local 12",
-   "type": "beat",
-   "url": "https://local12.com/sports/bengals",
-   "id": "local12"
-  },
-  {
-   "name": "ESPN",
-   "type": "national",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "id": "espn"
-  },
-  {
-   "name": "NFL.com",
-   "type": "national",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "id": "nfl-com"
-  },
-  {
-   "name": "The Ringer",
-   "type": "national",
-   "url": "https://www.theringer.com/nfl",
-   "id": "ringer"
-  },
-  {
-   "name": "PFF",
-   "type": "national",
-   "url": "https://www.pff.com/nfl",
-   "id": "pff"
-  }
- ],
- "season": 2026,
  "topics": [
   {
    "topic": "Burrow turnovers",
@@ -93,6 +40,7 @@
    ]
   },
   {
+   "stat_verdict": "supports",
    "topic": "Dexter Lawrence and Mafe",
    "sources": [
     "locked-on",
@@ -101,8 +49,7 @@
     "local12",
     "espn",
     "nfl-com"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
    "topic": "Cam Ward's career day",
@@ -116,6 +63,7 @@
    ]
   },
   {
+   "stat_verdict": "needs a new metric",
    "topic": "Defence vs tight ends",
    "sources": [
     "locked-on",
@@ -124,8 +72,7 @@
     "espn",
     "nfl-com",
     "ringer"
-   ],
-   "stat_verdict": "needs a new metric"
+   ]
   },
   {
    "topic": "Howell injury and edge depth",
@@ -139,6 +86,7 @@
    ]
   },
   {
+   "stat_verdict": "supports",
    "topic": "Falcons preview",
    "sources": [
     "locked-on",
@@ -147,8 +95,7 @@
     "espn",
     "nfl-com",
     "ringer"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
    "topic": "Madrid trip",
@@ -161,6 +108,7 @@
    ]
   },
   {
+   "stat_verdict": "supports",
    "topic": "Run game efficiency",
    "sources": [
     "locked-on",
@@ -168,18 +116,17 @@
     "espn",
     "nfl-com",
     "ringer"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
+   "stat_verdict": "supports",
    "topic": "Pass protection",
    "sources": [
     "locked-on",
     "local12",
     "ringer",
     "pff"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
    "topic": "Trade deadline targets",
@@ -198,13 +145,13 @@
    ]
   },
   {
+   "stat_verdict": "needs a new metric",
    "topic": "Jonathan Taylor price",
    "sources": [
     "locked-on",
     "espn",
     "nfl-com"
-   ],
-   "stat_verdict": "needs a new metric"
+   ]
   },
   {
    "topic": "AFC North race",
@@ -214,5 +161,58 @@
     "espn"
    ]
   }
- ]
+ ],
+ "season": 2026,
+ "sources": [
+  {
+   "type": "podcast",
+   "id": "locked-on",
+   "name": "Locked On Bengals",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+  },
+  {
+   "type": "beat",
+   "id": "bengals-com",
+   "name": "Bengals.com",
+   "url": "https://www.bengals.com/news/"
+  },
+  {
+   "type": "beat",
+   "id": "wcpo",
+   "name": "WCPO",
+   "url": "https://www.wcpo.com/sports/football/bengals"
+  },
+  {
+   "type": "beat",
+   "id": "local12",
+   "name": "Local 12",
+   "url": "https://local12.com/sports/bengals"
+  },
+  {
+   "type": "national",
+   "id": "espn",
+   "name": "ESPN",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+  },
+  {
+   "type": "national",
+   "id": "nfl-com",
+   "name": "NFL.com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+  },
+  {
+   "type": "national",
+   "id": "ringer",
+   "name": "The Ringer",
+   "url": "https://www.theringer.com/nfl"
+  },
+  {
+   "type": "national",
+   "id": "pff",
+   "name": "PFF",
+   "url": "https://www.pff.com/nfl"
+  }
+ ],
+ "written": "2026-11-04",
+ "week": 9
 }
