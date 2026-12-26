@@ -1,61 +1,60 @@
 {
- "season": 2026,
- "written": "2026-12-19",
  "week": 15,
+ "written": "2026-12-19",
+ "season": 2026,
  "sources": [
   {
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "type": "podcast",
    "name": "Locked On Bengals",
-   "id": "locked-on"
+   "id": "locked-on",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "type": "podcast"
   },
   {
-   "url": "https://www.bengals.com/news/",
-   "type": "beat",
    "name": "Bengals.com",
-   "id": "bengals-com"
+   "id": "bengals-com",
+   "url": "https://www.bengals.com/news/",
+   "type": "beat"
   },
   {
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "type": "beat",
    "name": "WCPO",
-   "id": "wcpo"
+   "id": "wcpo",
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "type": "beat"
   },
   {
-   "url": "https://local12.com/sports/bengals",
-   "type": "beat",
    "name": "Local 12",
-   "id": "local12"
+   "id": "local12",
+   "url": "https://local12.com/sports/bengals",
+   "type": "beat"
   },
   {
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "type": "national",
    "name": "ESPN",
-   "id": "espn"
+   "id": "espn",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "type": "national"
   },
   {
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "type": "national",
    "name": "NFL.com",
-   "id": "nfl-com"
+   "id": "nfl-com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "type": "national"
   },
   {
-   "url": "https://www.theringer.com/nfl",
-   "type": "national",
    "name": "The Ringer",
-   "id": "ringer"
+   "id": "ringer",
+   "url": "https://www.theringer.com/nfl",
+   "type": "national"
   },
   {
-   "url": "https://www.pff.com/nfl",
-   "type": "national",
    "name": "PFF",
-   "id": "pff"
+   "id": "pff",
+   "url": "https://www.pff.com/nfl",
+   "type": "national"
   }
  ],
  "opponent": "at CAR",
  "topics": [
   {
-   "topic": "Chiefs win",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -65,10 +64,10 @@
     "nfl-com",
     "ringer",
     "pff"
-   ]
+   ],
+   "topic": "Chiefs win"
   },
   {
-   "topic": "Run game and balance",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -78,10 +77,10 @@
     "nfl-com",
     "ringer"
    ],
-   "stat_verdict": "contradicts"
+   "stat_verdict": "contradicts",
+   "topic": "Run game and balance"
   },
   {
-   "topic": "Mafe and the defence's big plays",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -91,10 +90,10 @@
     "nfl-com",
     "ringer"
    ],
-   "stat_verdict": "supports"
+   "stat_verdict": "supports",
+   "topic": "Mafe and the defence's big plays"
   },
   {
-   "topic": "Panthers preview",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -103,10 +102,10 @@
     "nfl-com",
     "ringer",
     "pff"
-   ]
+   ],
+   "topic": "Panthers preview"
   },
   {
-   "topic": "AFC North race and seeding",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -115,21 +114,10 @@
     "espn",
     "nfl-com",
     "ringer"
-   ]
+   ],
+   "topic": "AFC North race and seeding"
   },
   {
-   "topic": "Higgins' return",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "Pass protection and the blitz",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -138,112 +126,124 @@
     "nfl-com",
     "ringer"
    ],
-   "stat_verdict": "contradicts"
+   "topic": "Higgins' return"
   },
   {
-   "topic": "Carolina's pass defence",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ],
+   "stat_verdict": "contradicts",
+   "topic": "Pass protection and the blitz"
+  },
+  {
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "ringer",
     "pff"
-   ]
+   ],
+   "topic": "Carolina's pass defence"
   },
   {
-   "topic": "Hubbard and the Panthers' run game",
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "espn",
-    "ringer"
-   ]
-  },
-  {
-   "topic": "Bryce Young under pressure",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "ringer"
    ],
-   "stat_verdict": "supports"
+   "topic": "Hubbard and the Panthers' run game"
   },
   {
-   "topic": "Flags on the Chiefs",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "ringer"
+   ],
+   "stat_verdict": "supports",
+   "topic": "Bryce Young under pressure"
+  },
+  {
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn"
-   ]
+   ],
+   "topic": "Flags on the Chiefs"
   },
   {
-   "topic": "Burrow's ribs",
    "sources": [
     "bengals-com",
     "wcpo"
-   ]
+   ],
+   "topic": "Burrow's ribs"
   },
   {
-   "topic": "Tight ends and the slot",
    "sources": [
     "locked-on",
     "espn"
    ],
-   "stat_verdict": "needs a new metric"
+   "stat_verdict": "needs a new metric",
+   "topic": "Tight ends and the slot"
   },
   {
-   "topic": "Schedule: Saturday in Indianapolis",
    "sources": [
     "locked-on",
     "wcpo",
     "local12"
-   ]
+   ],
+   "topic": "Schedule: Saturday in Indianapolis"
   },
   {
-   "topic": "Perine's hip",
    "sources": [
     "bengals-com",
     "espn"
-   ]
+   ],
+   "topic": "Perine's hip"
   },
   {
-   "topic": "Corners against McMillan and Coker",
    "sources": [
     "locked-on",
     "pff"
-   ]
+   ],
+   "topic": "Corners against McMillan and Coker"
   },
   {
-   "topic": "Hendrickson to injured reserve",
    "sources": [
     "locked-on",
     "local12"
-   ]
+   ],
+   "topic": "Hendrickson to injured reserve"
   },
   {
-   "topic": "Weather",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn",
     "ringer"
-   ]
+   ],
+   "topic": "Weather"
   },
   {
-   "topic": "Howell out for the season",
    "sources": [
     "bengals-com"
-   ]
+   ],
+   "topic": "Howell out for the season"
   },
   {
-   "topic": "Special teams",
    "sources": [
     "locked-on",
     "bengals-com"
-   ]
+   ],
+   "topic": "Special teams"
   }
  ]
 }
