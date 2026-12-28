@@ -1,58 +1,8 @@
 {
  "week": 8,
  "written": "2026-10-28",
- "season": 2026,
- "sources": [
-  {
-   "name": "Locked On Bengals",
-   "id": "locked-on",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "type": "podcast"
-  },
-  {
-   "name": "Bengals.com",
-   "id": "bengals-com",
-   "url": "https://www.bengals.com/news/",
-   "type": "beat"
-  },
-  {
-   "name": "WCPO",
-   "id": "wcpo",
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "type": "beat"
-  },
-  {
-   "name": "Local 12",
-   "id": "local12",
-   "url": "https://local12.com/sports/bengals",
-   "type": "beat"
-  },
-  {
-   "name": "ESPN",
-   "id": "espn",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "type": "national"
-  },
-  {
-   "name": "NFL.com",
-   "id": "nfl-com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "type": "national"
-  },
-  {
-   "name": "The Ringer",
-   "id": "ringer",
-   "url": "https://www.theringer.com/nfl",
-   "type": "national"
-  },
-  {
-   "name": "PFF",
-   "id": "pff",
-   "url": "https://www.pff.com/nfl",
-   "type": "national"
-  }
- ],
  "opponent": "vs TEN",
+ "season": 2026,
  "topics": [
   {
    "sources": [
@@ -87,8 +37,8 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "supports",
-   "topic": "Burrow efficiency"
+   "topic": "Burrow efficiency",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -121,8 +71,8 @@
     "nfl-com",
     "pff"
    ],
-   "stat_verdict": "supports",
-   "topic": "Hendrickson vs Orlando Brown"
+   "topic": "Hendrickson vs Orlando Brown",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -132,8 +82,8 @@
     "nfl-com",
     "pff"
    ],
-   "stat_verdict": "contradicts",
-   "topic": "Lawrence and Mafe"
+   "topic": "Lawrence and Mafe",
+   "stat_verdict": "contradicts"
   },
   {
    "sources": [
@@ -142,8 +92,8 @@
     "nfl-com",
     "ringer"
    ],
-   "stat_verdict": "supports",
-   "topic": "Titans preview and Pollard"
+   "topic": "Titans preview and Pollard",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -161,8 +111,8 @@
     "nfl-com",
     "pff"
    ],
-   "stat_verdict": "not testable yet",
-   "topic": "Run defence explosives and tackling"
+   "topic": "Run defence explosives and tackling",
+   "stat_verdict": "not testable yet"
   },
   {
    "sources": [
@@ -170,8 +120,8 @@
     "bengals-com",
     "nfl-com"
    ],
-   "stat_verdict": "supports",
-   "topic": "Shotgun vs under centre"
+   "topic": "Shotgun vs under centre",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -186,8 +136,8 @@
     "locked-on",
     "espn"
    ],
-   "stat_verdict": "supports",
-   "topic": "Run game efficiency"
+   "topic": "Run game efficiency",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -200,8 +150,58 @@
    "sources": [
     "locked-on"
    ],
-   "stat_verdict": "needs a new metric",
-   "topic": "Chase slot alignment"
+   "topic": "Chase slot alignment",
+   "stat_verdict": "needs a new metric"
+  }
+ ],
+ "sources": [
+  {
+   "type": "podcast",
+   "name": "Locked On Bengals",
+   "id": "locked-on",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+  },
+  {
+   "type": "beat",
+   "name": "Bengals.com",
+   "id": "bengals-com",
+   "url": "https://www.bengals.com/news/"
+  },
+  {
+   "type": "beat",
+   "name": "WCPO",
+   "id": "wcpo",
+   "url": "https://www.wcpo.com/sports/football/bengals"
+  },
+  {
+   "type": "beat",
+   "name": "Local 12",
+   "id": "local12",
+   "url": "https://local12.com/sports/bengals"
+  },
+  {
+   "type": "national",
+   "name": "ESPN",
+   "id": "espn",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+  },
+  {
+   "type": "national",
+   "name": "NFL.com",
+   "id": "nfl-com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+  },
+  {
+   "type": "national",
+   "name": "The Ringer",
+   "id": "ringer",
+   "url": "https://www.theringer.com/nfl"
+  },
+  {
+   "type": "national",
+   "name": "PFF",
+   "id": "pff",
+   "url": "https://www.pff.com/nfl"
   }
  ]
 }

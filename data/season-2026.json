@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "record": "9–5",
+  "record": "10–5",
   "games": [
     {
       "week": 1,
@@ -134,7 +134,9 @@
       "date": "Dec 27",
       "opp": "IND",
       "home": false,
-      "time": "1:00 pm"
+      "time": "1:00 pm",
+      "result": "W",
+      "score": "41–23"
     },
     {
       "week": 17,

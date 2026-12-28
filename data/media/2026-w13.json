@@ -1,58 +1,8 @@
 {
  "week": 13,
  "written": "2026-12-05",
- "season": 2026,
- "sources": [
-  {
-   "name": "Locked On Bengals",
-   "id": "locked-on",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "type": "podcast"
-  },
-  {
-   "name": "Bengals.com",
-   "id": "bengals-com",
-   "url": "https://www.bengals.com/news/",
-   "type": "beat"
-  },
-  {
-   "name": "WCPO",
-   "id": "wcpo",
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "type": "beat"
-  },
-  {
-   "name": "Local 12",
-   "id": "local12",
-   "url": "https://local12.com/sports/bengals",
-   "type": "beat"
-  },
-  {
-   "name": "ESPN",
-   "id": "espn",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "type": "national"
-  },
-  {
-   "name": "NFL.com",
-   "id": "nfl-com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "type": "national"
-  },
-  {
-   "name": "The Ringer",
-   "id": "ringer",
-   "url": "https://www.theringer.com/nfl",
-   "type": "national"
-  },
-  {
-   "name": "PFF",
-   "id": "pff",
-   "url": "https://www.pff.com/nfl",
-   "type": "national"
-  }
- ],
  "opponent": "at CLE",
+ "season": 2026,
  "topics": [
   {
    "sources": [
@@ -123,8 +73,8 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "supports",
-   "topic": "Mafe"
+   "topic": "Mafe",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -146,8 +96,8 @@
     "nfl-com",
     "ringer"
    ],
-   "stat_verdict": "supports",
-   "topic": "Run game"
+   "topic": "Run game",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -177,8 +127,8 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "needs a new metric",
-   "topic": "Dax Hill and the secondary"
+   "topic": "Dax Hill and the secondary",
+   "stat_verdict": "needs a new metric"
   },
   {
    "sources": [
@@ -205,8 +155,8 @@
     "bengals-com",
     "espn"
    ],
-   "stat_verdict": "supports",
-   "topic": "Risner's return and the line"
+   "topic": "Risner's return and the line",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -234,15 +184,65 @@
    "sources": [
     "locked-on"
    ],
-   "stat_verdict": "supports",
-   "topic": "Browns run defence"
+   "topic": "Browns run defence",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
     "locked-on"
    ],
-   "stat_verdict": "needs a new metric",
-   "topic": "Perine and Brown"
+   "topic": "Perine and Brown",
+   "stat_verdict": "needs a new metric"
+  }
+ ],
+ "sources": [
+  {
+   "type": "podcast",
+   "name": "Locked On Bengals",
+   "id": "locked-on",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+  },
+  {
+   "type": "beat",
+   "name": "Bengals.com",
+   "id": "bengals-com",
+   "url": "https://www.bengals.com/news/"
+  },
+  {
+   "type": "beat",
+   "name": "WCPO",
+   "id": "wcpo",
+   "url": "https://www.wcpo.com/sports/football/bengals"
+  },
+  {
+   "type": "beat",
+   "name": "Local 12",
+   "id": "local12",
+   "url": "https://local12.com/sports/bengals"
+  },
+  {
+   "type": "national",
+   "name": "ESPN",
+   "id": "espn",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+  },
+  {
+   "type": "national",
+   "name": "NFL.com",
+   "id": "nfl-com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+  },
+  {
+   "type": "national",
+   "name": "The Ringer",
+   "id": "ringer",
+   "url": "https://www.theringer.com/nfl"
+  },
+  {
+   "type": "national",
+   "name": "PFF",
+   "id": "pff",
+   "url": "https://www.pff.com/nfl"
   }
  ]
 }

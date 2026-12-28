@@ -1,58 +1,8 @@
 {
  "week": 11,
  "written": "2026-11-18",
- "season": 2026,
- "sources": [
-  {
-   "name": "Locked On Bengals",
-   "id": "locked-on",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "type": "podcast"
-  },
-  {
-   "name": "Bengals.com",
-   "id": "bengals-com",
-   "url": "https://www.bengals.com/news/",
-   "type": "beat"
-  },
-  {
-   "name": "WCPO",
-   "id": "wcpo",
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "type": "beat"
-  },
-  {
-   "name": "Local 12",
-   "id": "local12",
-   "url": "https://local12.com/sports/bengals",
-   "type": "beat"
-  },
-  {
-   "name": "ESPN",
-   "id": "espn",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "type": "national"
-  },
-  {
-   "name": "NFL.com",
-   "id": "nfl-com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "type": "national"
-  },
-  {
-   "name": "The Ringer",
-   "id": "ringer",
-   "url": "https://www.theringer.com/nfl",
-   "type": "national"
-  },
-  {
-   "name": "PFF",
-   "id": "pff",
-   "url": "https://www.pff.com/nfl",
-   "type": "national"
-  }
- ],
  "opponent": "at WAS",
+ "season": 2026,
  "topics": [
   {
    "sources": [
@@ -102,8 +52,8 @@
     "nfl-com",
     "pff"
    ],
-   "stat_verdict": "supports",
-   "topic": "Pass protection and Mims"
+   "topic": "Pass protection and Mims",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -112,8 +62,8 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "supports",
-   "topic": "Blitzing Burrow"
+   "topic": "Blitzing Burrow",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -125,8 +75,8 @@
     "nfl-com",
     "pff"
    ],
-   "stat_verdict": "supports",
-   "topic": "Defence vs Warren and the run"
+   "topic": "Defence vs Warren and the run",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -164,8 +114,8 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "supports",
-   "topic": "Run game and Chase Brown"
+   "topic": "Run game and Chase Brown",
+   "stat_verdict": "supports"
   },
   {
    "sources": [
@@ -209,8 +159,58 @@
     "espn",
     "nfl-com"
    ],
-   "stat_verdict": "supports",
-   "topic": "Shotgun vs under centre"
+   "topic": "Shotgun vs under centre",
+   "stat_verdict": "supports"
+  }
+ ],
+ "sources": [
+  {
+   "type": "podcast",
+   "name": "Locked On Bengals",
+   "id": "locked-on",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+  },
+  {
+   "type": "beat",
+   "name": "Bengals.com",
+   "id": "bengals-com",
+   "url": "https://www.bengals.com/news/"
+  },
+  {
+   "type": "beat",
+   "name": "WCPO",
+   "id": "wcpo",
+   "url": "https://www.wcpo.com/sports/football/bengals"
+  },
+  {
+   "type": "beat",
+   "name": "Local 12",
+   "id": "local12",
+   "url": "https://local12.com/sports/bengals"
+  },
+  {
+   "type": "national",
+   "name": "ESPN",
+   "id": "espn",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+  },
+  {
+   "type": "national",
+   "name": "NFL.com",
+   "id": "nfl-com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+  },
+  {
+   "type": "national",
+   "name": "The Ringer",
+   "id": "ringer",
+   "url": "https://www.theringer.com/nfl"
+  },
+  {
+   "type": "national",
+   "name": "PFF",
+   "id": "pff",
+   "url": "https://www.pff.com/nfl"
   }
  ]
 }
