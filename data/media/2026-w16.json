@@ -1,10 +1,7 @@
 {
- "week": 16,
- "written": "2026-12-26",
- "opponent": "at IND",
- "season": 2026,
  "topics": [
   {
+   "topic": "Carolina loss",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -14,47 +11,10 @@
     "nfl-com",
     "ringer",
     "pff"
-   ],
-   "topic": "Carolina loss"
+   ]
   },
   {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com"
-   ],
    "topic": "Burrow's form and ribs",
-   "stat_verdict": "supports"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "pff"
-   ],
-   "topic": "Chase Brown's ankle"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "wcpo",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Man coverage and the zero blitz",
-   "stat_verdict": "contradicts"
-  },
-  {
    "sources": [
     "locked-on",
     "bengals-com",
@@ -63,86 +23,123 @@
     "espn",
     "nfl-com"
    ],
-   "topic": "Coverage busts and Dax Hill"
+   "stat_verdict": "supports"
   },
   {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Red zone and the double timeout"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Zac Taylor and the staff"
-  },
-  {
+   "topic": "Chase Brown's ankle",
    "sources": [
     "locked-on",
     "bengals-com",
     "wcpo",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "AFC North race and odds"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
-    "local12",
-    "espn",
-    "nfl-com",
-    "ringer"
-   ],
-   "topic": "Colts' injuries on defence"
-  },
-  {
-   "sources": [
-    "locked-on",
-    "bengals-com",
     "local12",
     "espn",
     "nfl-com",
     "pff"
+   ]
+  },
+  {
+   "topic": "Man coverage and the zero blitz",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
    ],
-   "topic": "Pass rush and Mafe",
    "stat_verdict": "contradicts"
   },
   {
+   "topic": "Coverage busts and Dax Hill",
    "sources": [
     "locked-on",
     "bengals-com",
+    "wcpo",
+    "local12",
+    "espn",
+    "nfl-com"
+   ]
+  },
+  {
+   "topic": "Red zone and the double timeout",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Zac Taylor and the staff",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "AFC North race and odds",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "wcpo",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Colts' injuries on defence",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
+    "espn",
+    "nfl-com",
+    "ringer"
+   ]
+  },
+  {
+   "topic": "Pass rush and Mafe",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "local12",
     "espn",
     "nfl-com",
     "pff"
    ],
+   "stat_verdict": "contradicts"
+  },
+  {
    "topic": "Run game left unused",
+   "sources": [
+    "locked-on",
+    "bengals-com",
+    "espn",
+    "nfl-com",
+    "pff"
+   ],
    "stat_verdict": "supports"
   },
   {
+   "topic": "Anarumo reunion",
    "sources": [
     "locked-on",
     "bengals-com",
     "wcpo",
     "local12",
     "espn"
-   ],
-   "topic": "Anarumo reunion"
+   ]
   },
   {
+   "topic": "Richardson's legs",
    "sources": [
     "locked-on",
     "wcpo",
@@ -150,10 +147,10 @@
     "espn",
     "ringer"
    ],
-   "topic": "Richardson's legs",
    "stat_verdict": "needs a new metric"
   },
   {
+   "topic": "Pass protection",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -161,107 +158,110 @@
     "espn",
     "pff"
    ],
-   "topic": "Pass protection",
    "stat_verdict": "supports"
   },
   {
+   "topic": "Tight ends and linebackers in coverage",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12",
     "espn"
    ],
-   "topic": "Tight ends and linebackers in coverage",
    "stat_verdict": "needs a new metric"
   },
   {
+   "topic": "Explosive plays and yards after the catch",
    "sources": [
     "locked-on",
     "local12",
     "nfl-com",
     "ringer"
-   ],
-   "topic": "Explosive plays and yards after the catch"
+   ]
   },
   {
+   "topic": "Third down",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12"
-   ],
-   "topic": "Third down"
+   ]
   },
   {
+   "topic": "Edge and tackle depth",
    "sources": [
     "locked-on",
     "bengals-com",
     "local12"
-   ],
-   "topic": "Edge and tackle depth"
+   ]
   },
   {
+   "topic": "Starters left in a lost game",
    "sources": [
     "locked-on",
     "espn"
-   ],
-   "topic": "Starters left in a lost game"
+   ]
   },
   {
+   "topic": "Where to run on the Colts",
    "sources": [
     "locked-on",
     "espn"
-   ],
-   "topic": "Where to run on the Colts"
+   ]
   }
  ],
  "sources": [
   {
-   "type": "podcast",
    "name": "Locked On Bengals",
-   "id": "locked-on",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162"
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "id": "locked-on"
   },
   {
-   "type": "beat",
    "name": "Bengals.com",
-   "id": "bengals-com",
-   "url": "https://www.bengals.com/news/"
+   "type": "beat",
+   "url": "https://www.bengals.com/news/",
+   "id": "bengals-com"
   },
   {
-   "type": "beat",
    "name": "WCPO",
-   "id": "wcpo",
-   "url": "https://www.wcpo.com/sports/football/bengals"
-  },
-  {
    "type": "beat",
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "id": "wcpo"
+  },
+  {
    "name": "Local 12",
-   "id": "local12",
-   "url": "https://local12.com/sports/bengals"
+   "type": "beat",
+   "url": "https://local12.com/sports/bengals",
+   "id": "local12"
   },
   {
-   "type": "national",
    "name": "ESPN",
-   "id": "espn",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+   "type": "national",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "id": "espn"
   },
   {
-   "type": "national",
    "name": "NFL.com",
-   "id": "nfl-com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/"
+   "type": "national",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "id": "nfl-com"
   },
   {
-   "type": "national",
    "name": "The Ringer",
-   "id": "ringer",
-   "url": "https://www.theringer.com/nfl"
+   "type": "national",
+   "url": "https://www.theringer.com/nfl",
+   "id": "ringer"
   },
   {
-   "type": "national",
    "name": "PFF",
-   "id": "pff",
-   "url": "https://www.pff.com/nfl"
+   "type": "national",
+   "url": "https://www.pff.com/nfl",
+   "id": "pff"
   }
- ]
+ ],
+ "season": 2026,
+ "written": "2026-12-26",
+ "week": 16,
+ "opponent": "at IND"
 }
