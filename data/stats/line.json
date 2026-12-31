@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:46:38+00:00",
+ "generated": "2026-12-31T18:52:57+00:00",
  "season": 2026,
  "team": "CIN",
  "status": {
@@ -66,7 +66,7 @@
    {
     "label": "5 or more",
     "n": 164,
-    "epa": 0.088,
+    "epa": 0.087,
     "sacks": 13,
     "sack_rate": 0.079
    }
@@ -244,7 +244,7 @@
    "epa": 0.142,
    "success": 0.547,
    "rank": 11,
-   "league": 0.078
+   "league": 0.079
   },
   "no_play_action": {
    "n": 504,
@@ -256,13 +256,13 @@
    "n": 64,
    "epa": 0.428,
    "success": 0.625,
-   "league": 0.101
+   "league": 0.099
   },
   "after_failed_run": {
    "n": 114,
    "epa": 0.129,
    "success": 0.5,
-   "league": 0.024
+   "league": 0.025
   },
   "after_pass": {
    "n": 373,
@@ -400,19 +400,19 @@
     "epa": -0.359,
     "success": 0.368,
     "ypc": 3.8,
-    "league_success": 0.448,
+    "league_success": 0.447,
     "league_epa": 0.017,
     "rank": 29
    },
    {
     "gap": "left tackle",
-    "n": 45,
-    "epa": 0.099,
-    "success": 0.467,
-    "ypc": 5.8,
+    "n": 46,
+    "epa": 0.083,
+    "success": 0.457,
+    "ypc": 5.7,
     "league_success": 0.402,
     "league_epa": -0.026,
-    "rank": 7
+    "rank": 8
    },
    {
     "gap": "left guard",
@@ -420,7 +420,7 @@
     "epa": -0.017,
     "success": 0.436,
     "ypc": 3.9,
-    "league_success": 0.411,
+    "league_success": 0.412,
     "league_epa": -0.05,
     "rank": 10
    },
@@ -430,7 +430,7 @@
     "epa": -0.08,
     "success": 0.419,
     "ypc": 3.8,
-    "league_success": 0.449,
+    "league_success": 0.448,
     "league_epa": -0.041,
     "rank": 22
    },
@@ -446,13 +446,13 @@
    },
    {
     "gap": "right tackle",
-    "n": 35,
-    "epa": -0.086,
-    "success": 0.343,
-    "ypc": 3.5,
-    "league_success": 0.4,
-    "league_epa": -0.013,
-    "rank": 25
+    "n": 34,
+    "epa": -0.07,
+    "success": 0.353,
+    "ypc": 3.6,
+    "league_success": 0.401,
+    "league_epa": -0.012,
+    "rank": 24
    },
    {
     "gap": "right end",
@@ -460,8 +460,8 @@
     "epa": -0.003,
     "success": 0.5,
     "ypc": 4.1,
-    "league_success": 0.433,
-    "league_epa": 0.005,
+    "league_success": 0.431,
+    "league_epa": 0.002,
     "rank": 7
    }
   ],
@@ -590,7 +590,7 @@
     "epa": -0.172,
     "success": 0.424,
     "ypc": 2.8,
-    "league_success": 0.448,
+    "league_success": 0.447,
     "league_epa": 0.017,
     "rank": 14
    },
@@ -610,7 +610,7 @@
     "epa": -0.107,
     "success": 0.484,
     "ypc": 3.4,
-    "league_success": 0.411,
+    "league_success": 0.412,
     "league_epa": -0.05,
     "rank": 27
    },
@@ -620,7 +620,7 @@
     "epa": 0.078,
     "success": 0.514,
     "ypc": 3.0,
-    "league_success": 0.449,
+    "league_success": 0.448,
     "league_epa": -0.041,
     "rank": 32
    },
@@ -640,8 +640,8 @@
     "epa": -0.111,
     "success": 0.34,
     "ypc": 2.9,
-    "league_success": 0.4,
-    "league_epa": -0.013,
+    "league_success": 0.401,
+    "league_epa": -0.012,
     "rank": 7
    },
    {
@@ -650,8 +650,8 @@
     "epa": -0.166,
     "success": 0.303,
     "ypc": 1.8,
-    "league_success": 0.433,
-    "league_epa": 0.005,
+    "league_success": 0.431,
+    "league_epa": 0.002,
     "rank": 1
    }
   ],
@@ -780,7 +780,7 @@
     "epa": 0.315,
     "success": 0.5,
     "ypc": 6.9,
-    "league_success": 0.448,
+    "league_success": 0.447,
     "league_epa": 0.017,
     "rank": 25
    },
@@ -800,7 +800,7 @@
     "epa": -0.15,
     "success": 0.36,
     "ypc": 4.1,
-    "league_success": 0.411,
+    "league_success": 0.412,
     "league_epa": -0.05,
     "rank": 11
    },
@@ -810,7 +810,7 @@
     "epa": -0.006,
     "success": 0.485,
     "ypc": 4.0,
-    "league_success": 0.449,
+    "league_success": 0.448,
     "league_epa": -0.041,
     "rank": 27
    },
@@ -830,8 +830,8 @@
     "epa": 0.091,
     "success": 0.476,
     "ypc": 4.6,
-    "league_success": 0.4,
-    "league_epa": -0.013,
+    "league_success": 0.401,
+    "league_epa": -0.012,
     "rank": 27
    },
    {
@@ -840,8 +840,8 @@
     "epa": 0.001,
     "success": 0.432,
     "ypc": 4.2,
-    "league_success": 0.433,
-    "league_epa": 0.005,
+    "league_success": 0.431,
+    "league_epa": 0.002,
     "rank": 15
    }
   ],
