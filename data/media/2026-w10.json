@@ -159,58 +159,58 @@
    "stat_verdict": "supports"
   }
  ],
+ "season": 2026,
+ "week": 10,
+ "written": "2026-11-11",
  "sources": [
   {
-   "name": "Locked On Bengals",
    "type": "podcast",
+   "name": "Locked On Bengals",
    "url": "https://podcasts.apple.com/us/podcast/id1159723162",
    "id": "locked-on"
   },
   {
-   "name": "Bengals.com",
    "type": "beat",
+   "name": "Bengals.com",
    "url": "https://www.bengals.com/news/",
    "id": "bengals-com"
   },
   {
-   "name": "WCPO",
    "type": "beat",
+   "name": "WCPO",
    "url": "https://www.wcpo.com/sports/football/bengals",
    "id": "wcpo"
   },
   {
-   "name": "Local 12",
    "type": "beat",
+   "name": "Local 12",
    "url": "https://local12.com/sports/bengals",
    "id": "local12"
   },
   {
-   "name": "ESPN",
    "type": "national",
+   "name": "ESPN",
    "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
    "id": "espn"
   },
   {
-   "name": "NFL.com",
    "type": "national",
+   "name": "NFL.com",
    "url": "https://www.nfl.com/teams/cincinnati-bengals/",
    "id": "nfl-com"
   },
   {
-   "name": "The Ringer",
    "type": "national",
+   "name": "The Ringer",
    "url": "https://www.theringer.com/nfl",
    "id": "ringer"
   },
   {
-   "name": "PFF",
    "type": "national",
+   "name": "PFF",
    "url": "https://www.pff.com/nfl",
    "id": "pff"
   }
  ],
- "season": 2026,
- "written": "2026-11-11",
- "week": 10,
  "opponent": "vs PIT"
 }
