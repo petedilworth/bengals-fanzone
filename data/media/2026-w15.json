@@ -1,4 +1,57 @@
 {
+ "written": "2026-12-19",
+ "sources": [
+  {
+   "name": "Locked On Bengals",
+   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
+   "type": "podcast",
+   "id": "locked-on"
+  },
+  {
+   "name": "Bengals.com",
+   "url": "https://www.bengals.com/news/",
+   "type": "beat",
+   "id": "bengals-com"
+  },
+  {
+   "name": "WCPO",
+   "url": "https://www.wcpo.com/sports/football/bengals",
+   "type": "beat",
+   "id": "wcpo"
+  },
+  {
+   "name": "Local 12",
+   "url": "https://local12.com/sports/bengals",
+   "type": "beat",
+   "id": "local12"
+  },
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+   "type": "national",
+   "id": "espn"
+  },
+  {
+   "name": "NFL.com",
+   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+   "type": "national",
+   "id": "nfl-com"
+  },
+  {
+   "name": "The Ringer",
+   "url": "https://www.theringer.com/nfl",
+   "type": "national",
+   "id": "ringer"
+  },
+  {
+   "name": "PFF",
+   "url": "https://www.pff.com/nfl",
+   "type": "national",
+   "id": "pff"
+  }
+ ],
+ "opponent": "at CAR",
+ "week": 15,
  "topics": [
   {
    "topic": "Chiefs win",
@@ -15,6 +68,7 @@
   },
   {
    "topic": "Run game and balance",
+   "stat_verdict": "contradicts",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -23,11 +77,11 @@
     "espn",
     "nfl-com",
     "ringer"
-   ],
-   "stat_verdict": "contradicts"
+   ]
   },
   {
    "topic": "Mafe and the defence's big plays",
+   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -36,8 +90,7 @@
     "espn",
     "nfl-com",
     "ringer"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
    "topic": "Panthers preview",
@@ -76,6 +129,7 @@
   },
   {
    "topic": "Pass protection and the blitz",
+   "stat_verdict": "contradicts",
    "sources": [
     "locked-on",
     "bengals-com",
@@ -83,8 +137,7 @@
     "espn",
     "nfl-com",
     "ringer"
-   ],
-   "stat_verdict": "contradicts"
+   ]
   },
   {
    "topic": "Carolina's pass defence",
@@ -107,13 +160,13 @@
   },
   {
    "topic": "Bryce Young under pressure",
+   "stat_verdict": "supports",
    "sources": [
     "locked-on",
     "bengals-com",
     "espn",
     "ringer"
-   ],
-   "stat_verdict": "supports"
+   ]
   },
   {
    "topic": "Flags on the Chiefs",
@@ -133,11 +186,11 @@
   },
   {
    "topic": "Tight ends and the slot",
+   "stat_verdict": "needs a new metric",
    "sources": [
     "locked-on",
     "espn"
-   ],
-   "stat_verdict": "needs a new metric"
+   ]
   },
   {
    "topic": "Schedule: Saturday in Indianapolis",
@@ -192,58 +245,5 @@
    ]
   }
  ],
- "written": "2026-12-19",
- "sources": [
-  {
-   "id": "locked-on",
-   "name": "Locked On Bengals",
-   "url": "https://podcasts.apple.com/us/podcast/id1159723162",
-   "type": "podcast"
-  },
-  {
-   "id": "bengals-com",
-   "name": "Bengals.com",
-   "url": "https://www.bengals.com/news/",
-   "type": "beat"
-  },
-  {
-   "id": "wcpo",
-   "name": "WCPO",
-   "url": "https://www.wcpo.com/sports/football/bengals",
-   "type": "beat"
-  },
-  {
-   "id": "local12",
-   "name": "Local 12",
-   "url": "https://local12.com/sports/bengals",
-   "type": "beat"
-  },
-  {
-   "id": "espn",
-   "name": "ESPN",
-   "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
-   "type": "national"
-  },
-  {
-   "id": "nfl-com",
-   "name": "NFL.com",
-   "url": "https://www.nfl.com/teams/cincinnati-bengals/",
-   "type": "national"
-  },
-  {
-   "id": "ringer",
-   "name": "The Ringer",
-   "url": "https://www.theringer.com/nfl",
-   "type": "national"
-  },
-  {
-   "id": "pff",
-   "name": "PFF",
-   "url": "https://www.pff.com/nfl",
-   "type": "national"
-  }
- ],
- "week": 15,
- "opponent": "at CAR",
  "season": 2026
 }
